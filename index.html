@@ -396,7 +396,7 @@ function vOverview(){
 function vPillars(){
   return `<div class="pillars">
     <a href="#tracker"><span class="k">Data</span><b>AI incident tracker</b><small>${N} cases from ${yr0} to ${yr1}. Each has its sources, and the whole set can be filtered and downloaded.</small></a>
-    <a href="#cyber"><span class="k">Cyber</span><b>Cyber operations</b><small>A separate dataset on armed groups' cyber operations. A pilot release of ${CYBER.events.length} events is available now.</small></a>
+    <a href="#cyber"><span class="k">Cyber</span><b>Cyber operations</b><small>A separate dataset on armed groups' cyber operations. ${CYBER.events.length?`A pilot release of ${CYBER.events.length} events is available now.`:'In development.'}</small></a>
     <a href="#network"><span class="k">Network</span><b>Research network</b><small>For researchers and practitioners who work on armed groups and technology.</small></a>
     <a href="#students"><span class="k">Students</span><b>Student coders</b><small>Undergraduates train as coders and help build the data.</small></a>
   </div>`;
@@ -533,7 +533,7 @@ function vProjects(){
     <section class="section" style="margin-top:36px">
       <div class="pub-group">Data</div><div class="pub-list" style="margin-top:0;border-top:0">
         <div class="pub-row"><div class="y">v1</div><div><div class="title"><a href="#tracker">TRAIL AI Data</a></div><div class="meta">${N} cases &middot; ${yr0} to ${yr1} &middot; 13 use categories &middot; three-point confidence score</div></div><div class="actions"><a href="#tracker">Explore &rarr;</a></div></div>
-        <div class="pub-row"><div class="y">Pilot</div><div><div class="title"><a href="#cyber">TRAIL Cyber Data</a></div><div class="meta">${CYBER.events.length} events &middot; 2025 to 2026 &middot; claimed and corroborated effects coded separately</div></div><div class="actions"><a href="#cyber">Explore &rarr;</a></div></div></div>
+        ${CYBER.events.length?`<div class="pub-row"><div class="y">Pilot</div><div><div class="title"><a href="#cyber">TRAIL Cyber Data</a></div><div class="meta">${CYBER.events.length} events &middot; 2025 to 2026 &middot; claimed and corroborated effects coded separately</div></div><div class="actions"><a href="#cyber">Explore &rarr;</a></div></div>`:`<div class="pub-row"><div class="y">2027</div><div><div class="title"><a href="#cyber">TRAIL Cyber Data</a></div><div class="meta">In development</div></div><div class="actions"><a href="#cyber">About &rarr;</a></div></div>`}</div>
       <div class="pub-group">TRAIL Insights</div><div class="pub-list" style="margin-top:0;border-top:0"><div class="pub-row"><div class="y">2027</div><div><div class="title">The first issues of TRAIL Insights</div><div class="meta">In preparation</div></div><div class="actions"><a href="#subscribe">Subscribe &rarr;</a></div></div></div>
       <div class="pub-group">Related published work</div><div class="pub-list" style="margin-top:0;border-top:0">${PROJ.related.map(projRow).join('')}</div>
     </section>`;
