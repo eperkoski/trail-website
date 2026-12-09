@@ -1,0 +1,67 @@
+code,stream,language,target,query
+A01,Official records,en,US DOJ,"site:justice.gov terrorism ""ChatGPT"" OR ""artificial intelligence"" OR chatbot defendant"
+A02,Official records,en,UK CPS,"site:cps.gov.uk terrorism ""ChatGPT"" OR ""artificial intelligence"" OR ""AI"""
+A03,Official records,en,UK judiciary,"site:judiciary.uk terrorism sentencing remarks ""ChatGPT"" OR ""artificial intelligence"" OR chatbot"
+A04,Official records,en,UK CTP,"Counter Terrorism Policing charged teenager ""AI"" OR ""ChatGPT"" OR chatbot extremist"
+A05,Official records,en,Australia,"AFP OR ""Joint Counter Terrorism Team"" charged ""artificial intelligence"" OR ChatGPT OR chatbot terrorism"
+A06,Official records,en,Singapore,"site:isd.gov.sg ""artificial intelligence"" OR chatbot OR ""AI"""
+A07,Official records,en,India,"NIA OR ATS terror module ""ChatGPT"" OR ""artificial intelligence"" OR ""AI tools"" arrested"
+A08,Official records,es,Spain,"yihadista detenido ""inteligencia artificial"" Policía Nacional OR ""Guardia Civil"""
+A09,Official records,fr,France,"parquet national antiterroriste ""ChatGPT"" OR ""intelligence artificielle"""
+A10,Official records,de,Germany,"Generalbundesanwalt OR Staatsanwaltschaft Terror ""ChatGPT"" OR ""Künstliche Intelligenz"" Anklage"
+A11,Official records,de,Austria/Switzerland,"Terror Prozess Jugendlicher ""ChatGPT"" OR ""KI"" Islamist Österreich OR Schweiz"
+A12,Official records,nl,Netherlands/Belgium,"terrorisme verdachte ""ChatGPT"" OR ""kunstmatige intelligentie"" OR ""AI"""
+A13,Official records,sv,Nordics,"terror ChatGPT OR ""AI"" åklagare OR dom OR gripen"
+A14,Official records,it,Italy,"terrorismo ""intelligenza artificiale"" OR ChatGPT arrestato jihadista OR suprematista"
+A15,Official records,he/en,Israel,"Shin Bet OR indictment terror ""ChatGPT"" OR ""artificial intelligence"" OR ""AI-generated"""
+A16,Official records,ru,Russia/Central Asia,теракт нейросеть OR ИИ OR ChatGPT задержан ФСБ
+A17,Official records,tr,Turkey,"terör ""yapay zeka"" DEAŞ OR IŞİD gözaltı"
+A18,Official records,id,Indonesia/Malaysia,"teroris ""kecerdasan buatan"" OR ChatGPT Densus 88 OR ditangkap"
+A19,Official records,en,UN,"UN Analytical Support and Sanctions Monitoring Team report 2026 ""artificial intelligence"" ISIL Al-Qaida"
+A20,Official records,en,Europol,Europol TE-SAT 2026 artificial intelligence terrorist case
+A21,Official records,en,US courts,"courtlistener terrorism ""ChatGPT"" complaint affidavit OR indictment"
+A22,Official records,en,Canada,"RCMP terrorism charges youth ""artificial intelligence"" OR ChatGPT OR chatbot"
+A23,Official records,pt,Brazil,"ataque escola extremista ""inteligência artificial"" OR ChatGPT polícia preso"
+B01,AI company reports,en,OpenAI,"OpenAI ""disrupting malicious uses of AI"" report terrorist OR extremist OR violent"
+B02,AI company reports,en,Anthropic,Anthropic threat intelligence report misuse Claude extremist OR terrorist OR militant
+B03,AI company reports,en,Google,"Google Threat Intelligence Group ""adversarial misuse"" Gemini terrorist OR extremist OR Hezbollah OR Hamas"
+B04,AI company reports,en,Meta,"Meta adversarial threat report generative AI terrorist OR ""dangerous organizations"""
+B05,AI company reports,en,Microsoft,Microsoft threat report AI misuse terrorist OR extremist group
+B06,AI company reports,en,GIFCT/eSafety/Ofcom,eSafety OR Ofcom OR GIFCT generative AI terrorist content case report
+C01,News,en,Hezbollah,"Hezbollah ""AI-generated"" OR deepfake OR ""artificial intelligence"" propaganda OR drones"
+C02,News,en,Hamas/PIJ,"Hamas OR ""Islamic Jihad"" ""AI-generated"" OR deepfake video propaganda"
+C03,News,en,IS provinces,"Islamic State Somalia OR Mozambique OR Sahel OR ""West Africa"" ""artificial intelligence"" OR ""AI-generated"""
+C04,News,en,ISKP,"ISKP OR ""Islamic State Khorasan"" ""artificial intelligence"" OR ""AI-generated"" OR chatbot"
+C05,News,en,AQ affiliates,"al-Shabaab OR JNIM OR AQAP OR AQIS ""artificial intelligence"" OR ""AI-generated"" OR deepfake"
+C06,News,en,TTP/Baloch,"TTP OR ""Pakistani Taliban"" OR Baloch ""AI-generated"" OR deepfake OR ""artificial intelligence"" propaganda"
+C07,News,en,Houthis/Iraq militias,"Houthis OR ""Kataib Hezbollah"" OR ""Iraqi militias"" ""AI-generated"" OR deepfake"
+C08,News,en,Far right networks,"Terrorgram OR ""The Base"" OR ""Active Club"" OR Atomwaffen ""AI-generated"" OR chatbot OR ""artificial intelligence"""
+C09,News,en,NVE/Com/764,"764 OR ""Com network"" OR nihilistic extremist ""AI-generated"" OR chatbot OR ChatGPT"
+C10,News,en,Lone actor plots,"attacker OR shooter ""used ChatGPT"" OR ""asked ChatGPT"" plan attack manifesto"
+C11,News,en,Lone actor plots,"teenager radicalised chatbot OR ""AI chatbot"" terror plot arrested"
+C12,News,en,Antigovernment,"militia OR ""sovereign citizen"" OR accelerationist ""used AI"" OR ChatGPT OR ""AI-generated"" plot"
+C13,News,en,Modality: voice,"extremist OR militant OR terrorist ""voice cloning"" OR ""cloned voice"" OR ""AI voice"""
+C14,News,en,Modality: video,"AI anchor OR ""AI-generated news"" OR ""synthetic presenter"" jihadist OR extremist OR militant"
+C15,News,en,Modality: music/images,AI-generated songs OR music OR memes neo-Nazi OR jihadist OR extremist
+C16,News,en,Drones/weapons,"militants OR insurgents ""AI"" drones OR ""AI-enabled"" attack armed group"
+C17,News,en,Other armed groups,"PKK OR ELN OR ""FARC dissidents"" OR Maoist OR ""Arakan Army"" ""artificial intelligence"" OR ""AI-generated"""
+C18,News,en,South Asia/Hindutva/Khalistan,"Khalistan OR Hindutva OR Kashmir militant ""AI-generated"" OR deepfake propaganda"
+C19,News,en,Cartels,"cartel CJNG OR Sinaloa ""artificial intelligence"" OR deepfake OR ""AI"" recruitment OR extortion"
+C20,News,ar,Arabic,"الذكاء الاصطناعي داعش OR القاعدة OR ""تنظيم الدولة"" دعاية"
+C21,News,fr,French,"djihadiste OR ""État islamique"" ""intelligence artificielle"" OR ChatGPT OR ""générée par IA"""
+C22,News,es,Spanish,"yihadista OR terrorista ""inteligencia artificial"" OR ChatGPT OR ""generado con IA"""
+C23,News,de,German,"Islamist OR Rechtsextremist ""KI-generiert"" OR ChatGPT OR ""Künstliche Intelligenz"" Anschlag"
+C24,News,pt,Portuguese,"extremista OR neonazista OR terrorista ""inteligência artificial"" OR ChatGPT ataque"
+C25,News,he,Hebrew,"מחבל ChatGPT OR ""בינה מלאכותית"" פיגוע"
+C26,News,ur/en,Urdu/Pakistan,"دہشت گرد ""مصنوعی ذہانت"""
+C27,News,ru,Russian,"террорист нейросеть OR ""искусственный интеллект"" вербовка OR пропаганда"
+D01,Research and trackers (cross-check),en,GNET,"site:gnet-research.org ""AI"" 2026"
+D02,Research and trackers (cross-check),en,ICCT,site:icct.nl artificial intelligence terrorist use
+D03,Research and trackers (cross-check),en,ISD,site:isdglobal.org generative AI extremist
+D04,Research and trackers (cross-check),en,CTC Sentinel,site:ctc.westpoint.edu artificial intelligence
+D05,Research and trackers (cross-check),en,Tech Against Terrorism,site:techagainstterrorism.org generative AI terrorist
+D06,Research and trackers (cross-check),en,MEMRI JTTM,"MEMRI JTTM jihadi ""artificial intelligence"" OR ""AI-generated"""
+D07,Research and trackers (cross-check),en,ADL/SPLC,"ADL OR SPLC extremists ""AI-generated"" OR chatbot report"
+D08,Research and trackers (cross-check),en,CEP,"Counter Extremism Project ""AI-generated"" OR ""artificial intelligence"" extremist"
+D09,Research and trackers (cross-check),en,SITE/Graphika/DFRLab,"SITE Intelligence OR Graphika OR DFRLab extremist ""generative AI"""
+D10,Research and trackers (cross-check),en,AIID/OECD,incidentdatabase.ai OR oecd.ai incident terrorist OR extremist AI
