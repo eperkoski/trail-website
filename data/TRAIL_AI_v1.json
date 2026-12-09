@@ -557,7 +557,7 @@
   },
   {
    "id": 18,
-   "actor": "Islamic State supporters (chatbot personas)",
+   "actor": "Islamic State supporters (chatbot characters)",
    "actor_type": "supporter network",
    "ideology": "jihadist_is",
    "ideology_detail": "Islamic State supporters",
@@ -1931,7 +1931,7 @@
    "year": 2026,
    "month": 0,
    "date": "2025-2026",
-   "tool": "Unnamed persona/image generators",
+   "tool": "Unnamed avatar/image generators",
    "tool_type": "image_gen",
    "use_primary": "recruitment",
    "uses": [
@@ -1942,7 +1942,7 @@
    ],
    "tier": "content",
    "outcome": "ongoing_campaign",
-   "description": "Tuareg separatist coalition reportedly used AI-generated personas on TikTok, cross-promoting each other, to promote independence and recruit fighters while protecting operational security.",
+   "description": "Tuareg separatist coalition reportedly used AI-generated fake profiles on TikTok, cross-promoting each other, to promote independence and recruit fighters while protecting operational security.",
    "sources": [
     "https://adf-magazine.com/2026/10/generative-ai-alters-the-battlefield-in-mali/"
    ],
