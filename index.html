@@ -561,7 +561,7 @@ function vTracker(){
   const offInd = I.filter(r=>r.official && (r.actor_type==='lone actor'||r.actor_type==='small cell')).length;
   return `<div class="pagehead"><div class="eyebrow">TRAIL AI Data &middot; version 1</div><h2>Terrorist and extremist uses of AI</h2>
     <p class="sub">Each case is a publicly reported instance of a terrorist, insurgent, violent extremist or ideologically motivated actor using AI. Summaries describe what happened without operational detail.</p></div>
-  <div class="dl"><div><div class="eyebrow">Download &middot; version 1 &middot; December 2026</div><h3>${N} cases, free to use with citation</h3><p>CSV and JSON files with every case and its sources. A full codebook and an archived release with a DOI will follow.</p></div>
+  <div class="dl"><div><div class="eyebrow">Download &middot; version 1 &middot; December 2026</div><h3>${N} cases, free to use with citation</h3><p>CSV and JSON files with every case and its sources. A full codebook and an archived release with a DOI will follow.</p><div class="aside-label" style="margin-top:16px">Suggested citation</div><div class="cite">Perkoski, Evan. 2026. TRAIL AI Data, version 1. Terrorism, Rebellion and AI Lab, University of Connecticut. https://trailhq.org. DOI forthcoming.</div><button class="copy" data-copy="Perkoski, Evan. 2026. TRAIL AI Data, version 1. Terrorism, Rebellion and AI Lab, University of Connecticut. https://trailhq.org. DOI forthcoming.">Copy citation</button></div>
   <div class="dlbtns"><a class="btn" href="data/TRAIL_AI_v1.csv" download>CSV</a><a class="btn ghost" href="data/TRAIL_AI_v1.json" download>JSON</a></div></div>
 
   <div class="stats">
@@ -672,7 +672,7 @@ function vMethod(){
   <aside>
     <div class="aside-block"><div class="aside-label">Version</div>Version 1, December 2026. Cases through ${esc(DATA.through)}.</div>
     <div class="aside-block"><div class="aside-label">Download</div><div class="link-row" style="margin-top:4px"><a href="data/TRAIL_AI_v1.csv" download>CSV</a><a href="data/TRAIL_AI_v1.json" download>JSON</a></div></div>
-    <div class="aside-block"><div class="aside-label">Cite as</div><div class="cite">Perkoski, Evan. 2026. TRAIL AI Data, version 1. Terrorism, Rebellion and AI Lab, University of Connecticut.</div></div>
+    <div class="aside-block"><div class="aside-label">Cite as</div><div class="cite">Perkoski, Evan. 2026. TRAIL AI Data, version 1. Terrorism, Rebellion and AI Lab, University of Connecticut. https://trailhq.org. DOI forthcoming.</div><button class="copy" data-copy="Perkoski, Evan. 2026. TRAIL AI Data, version 1. Terrorism, Rebellion and AI Lab, University of Connecticut. https://trailhq.org. DOI forthcoming.">Copy citation</button></div>
     <div class="aside-block"><div class="aside-label">Report a case</div>If you know of a documented case we have missed, or see an error, email evan.perkoski@uconn.edu with a public source. Corrections are listed with the next release.</div>
   </aside></div>`;
 }
@@ -746,7 +746,7 @@ function vCyber(){
         ${e.conf_note?`<dt>Coding note</dt><dd>${esc(e.conf_note)}</dd>`:''}</dl></div></td></tr>`:''}`).join('');
   return `<div class="pagehead"><div class="eyebrow">TRAIL Cyber Data &middot; pilot release</div><h2>Which armed groups carry out cyber operations?</h2>
     <p class="sub">A separate TRAIL dataset on cyber operations that terrorist, insurgent and other armed groups, or personas speaking for them, have carried out or claimed. It shares actor identifiers with the AI data, so the two can be linked.</p></div>
-  <div class="dl"><div><div class="eyebrow">Download &middot; pilot &middot; December 2026</div><h3>${E.length} events, January 2025 to November 2026</h3><p>A preliminary release from a three-month pilot. Coding rules may change before the first full release, so treat these data as provisional.</p></div>
+  <div class="dl"><div><div class="eyebrow">Download &middot; pilot &middot; December 2026</div><h3>${E.length} events, January 2025 to November 2026</h3><p>A preliminary release from a three-month pilot. Coding rules may change before the first full release, so treat these data as provisional.</p><div class="aside-label" style="margin-top:16px">Suggested citation</div><div class="cite">Perkoski, Evan. 2026. TRAIL Cyber Data, pilot release, December 2026. Terrorism, Rebellion and AI Lab, University of Connecticut. https://trailhq.org/#cyber. DOI forthcoming.</div><button class="copy" data-copy="Perkoski, Evan. 2026. TRAIL Cyber Data, pilot release, December 2026. Terrorism, Rebellion and AI Lab, University of Connecticut. https://trailhq.org/#cyber. DOI forthcoming.">Copy citation</button></div>
   <div class="dlbtns"><a class="btn" href="data/TRAIL_Cyber_pilot.csv" download>CSV</a><a class="btn ghost" href="data/TRAIL_Cyber_pilot.json" download>JSON</a></div></div>
   <div class="stats">
     <div><b>${E.length}</b><small>events coded</small></div>
