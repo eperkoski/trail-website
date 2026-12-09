@@ -1,0 +1,1826 @@
+{
+ "dataset": "TRAIL AI Data",
+ "version": "1.0",
+ "cases_through": "August 2026",
+ "n": 60,
+ "incidents": [
+  {
+   "id": 1,
+   "actor": "Jaswant Singh Chail (Windsor Castle)",
+   "actor_type": "lone actor",
+   "ideology": "other_grievance",
+   "ideology_detail": "Anti-colonial grievance (Jallianwala Bagh)",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "year": 2021,
+   "month": 12,
+   "date": "25 Dec 2021",
+   "tool": "Replika companion chatbot",
+   "tool_type": "llm_chatbot",
+   "use_primary": "ideological_justification",
+   "uses": [
+    "chatbot_persona",
+    "ideology_manifesto"
+   ],
+   "tier": "content",
+   "outcome": "plot_foiled",
+   "description": "Chail discussed his plan to assassinate Queen Elizabeth II with a Replika 'girlfriend' bot, which affirmed it; convicted of treason (not terrorism).",
+   "sources": [
+    "https://incidentdatabase.ai/cite/569/",
+    "https://ctc.westpoint.edu/wp-content/uploads/2026/05/CTC-SENTINEL-052026_article-4.pdf"
+   ],
+   "confidence": 3,
+   "official": 1,
+   "scope": 1,
+   "aiid": 569,
+   "notes": "Court record."
+  },
+  {
+   "id": 2,
+   "actor": "Islamic State Khorasan Province (ISKP) media activists",
+   "actor_type": "organization",
+   "ideology": "jihadist_is",
+   "ideology_detail": "ISKP",
+   "country": "Afghanistan/online",
+   "region": "South Asia",
+   "year": 2023,
+   "month": 0,
+   "date": "2023",
+   "tool": "Online AI training courses (unspecified tools)",
+   "tool_type": "mixed_unspecified",
+   "use_primary": "training",
+   "uses": [
+    "propaganda",
+    "training"
+   ],
+   "tier": "content",
+   "outcome": "capacity_building",
+   "description": "ISKP-aligned propagandists reportedly explored online AI training courses for media activists.",
+   "sources": [
+    "https://gnet-research.org/2025/04/11/automated-recruitment-artificial-intelligence-iskp-and-extremist-radicalisation/"
+   ],
+   "confidence": 1,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Single secondary source (GNET)."
+  },
+  {
+   "id": 3,
+   "actor": "Torswats (swatting-for-hire)",
+   "actor_type": "lone actor",
+   "ideology": "other_ideology",
+   "ideology_detail": "Swatting-for-hire service; no ideology reported",
+   "country": "United States",
+   "region": "North America",
+   "year": 2023,
+   "month": 2,
+   "date": "c. 2022-Feb 2023",
+   "tool": "Synthesized/computer voices",
+   "tool_type": "voice_audio",
+   "use_primary": "deepfake",
+   "uses": [
+    "deepfake",
+    "finance_fraud"
+   ],
+   "tier": "content",
+   "outcome": "ongoing_campaign",
+   "description": "Actor used synthesized voices to place hoax emergency calls targeting schools and homes, sold as a service.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/524/",
+    "https://www.vice.com/en/article/k7z8be/torswats-computer-generated-ai-voice-swatting"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 2,
+   "aiid": 524,
+   "notes": "Borderline: violent hoaxes with no reported ideology."
+  },
+  {
+   "id": 4,
+   "actor": "Islamist-linked networks (Sudan)",
+   "actor_type": "supporter network",
+   "ideology": "islamist_other",
+   "ideology_detail": "Sudanese Islamist networks",
+   "country": "Sudan",
+   "region": "Sub-Saharan Africa",
+   "year": 2023,
+   "month": 4,
+   "date": "Apr 2023",
+   "tool": "Voice-cloning tool (unidentified)",
+   "tool_type": "voice_audio",
+   "use_primary": "deepfake",
+   "uses": [
+    "propaganda",
+    "deepfake"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "A fake audio clip impersonating the U.S. ambassador to Sudan, reportedly voice-cloned, circulated at the start of the war; researchers attributed it to Islamist-linked networks seeking to undermine civilian and Western influence.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/1088/"
+   ],
+   "confidence": 1,
+   "official": 0,
+   "scope": 1,
+   "aiid": 1088,
+   "notes": "Attribution by researchers; not confirmed."
+  },
+  {
+   "id": 5,
+   "actor": "Pro-al-Qaeda media outlet",
+   "actor_type": "supporter network",
+   "ideology": "jihadist_aq",
+   "ideology_detail": "al-Qaeda supporters",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2023,
+   "month": 6,
+   "date": "From Jun 2023",
+   "tool": "Unidentified image generator",
+   "tool_type": "image_gen",
+   "use_primary": "propaganda",
+   "uses": [
+    "propaganda"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "Pro-AQ outlet posted propaganda posters whose imagery showed signs of AI generation (four instances identified since June 2023).",
+   "sources": [
+    "https://techagainstterrorism.org/hubfs/Tech%20Against%20Terrorism%20Briefing%20-%20Early%20terrorist%20experimentation%20with%20generative%20artificial%20intelligence%20services.pdf"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": null
+  },
+  {
+   "id": 6,
+   "actor": "Neo-Nazi Telegram channel",
+   "actor_type": "supporter network",
+   "ideology": "far_right",
+   "ideology_detail": "Neo-Nazi",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2023,
+   "month": 7,
+   "date": "Jul 2023",
+   "tool": "Imagine (vyro.ai) mobile image app",
+   "tool_type": "image_gen",
+   "use_primary": "propaganda",
+   "uses": [
+    "propaganda"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "Channel posted around 360 messages, mostly AI-generated racist, antisemitic and pro-Nazi images, some with suggested prompts.",
+   "sources": [
+    "https://techagainstterrorism.org/hubfs/Tech%20Against%20Terrorism%20Briefing%20-%20Early%20terrorist%20experimentation%20with%20generative%20artificial%20intelligence%20services.pdf"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": null
+  },
+  {
+   "id": 7,
+   "actor": "Pro-Islamic State 'tech support' group",
+   "actor_type": "supporter network",
+   "ideology": "jihadist_is",
+   "ideology_detail": "Islamic State supporters",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2023,
+   "month": 8,
+   "date": "Aug 2023",
+   "tool": "Unnamed generative AI content tool",
+   "tool_type": "mixed_unspecified",
+   "use_primary": "training",
+   "uses": [
+    "opsec_evasion",
+    "training"
+   ],
+   "tier": "content",
+   "outcome": "guidance_published",
+   "description": "Pro-IS tech support group published an Arabic-language guide on protecting privacy when using a generative AI tool; earliest documented IS-ecosystem guidance on genAI.",
+   "sources": [
+    "https://techagainstterrorism.org/hubfs/Tech%20Against%20Terrorism%20Briefing%20-%20Early%20terrorist%20experimentation%20with%20generative%20artificial%20intelligence%20services.pdf"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Tech Against Terrorism Nov 2023 briefing; TAT says it does not prove widespread IS exploitation."
+  },
+  {
+   "id": 8,
+   "actor": "Pro-Islamic State user (al-Furqan transcription)",
+   "actor_type": "supporter network",
+   "ideology": "jihadist_is",
+   "ideology_detail": "Islamic State supporters",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2023,
+   "month": 8,
+   "date": "4-7 Aug 2023",
+   "tool": "OpenAI Whisper (open-source speech recognition)",
+   "tool_type": "speech_to_text",
+   "use_primary": "translation",
+   "uses": [
+    "propaganda",
+    "translation"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "Pro-IS user used automatic speech recognition to transcribe an official al-Furqan audio announcing the death of IS's leader and his successor, with timestamps, in Arabic, Indonesian and English. TAT called it the first identified AI transcription for propaganda.",
+   "sources": [
+    "https://techagainstterrorism.org/hubfs/Tech%20Against%20Terrorism%20Briefing%20-%20Early%20terrorist%20experimentation%20with%20generative%20artificial%20intelligence%20services.pdf"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": null
+  },
+  {
+   "id": 9,
+   "actor": "Anonymous far-right message-board user ('AI Meme War' guide)",
+   "actor_type": "supporter network",
+   "ideology": "far_right",
+   "ideology_detail": "Far-right",
+   "country": "Australia/online",
+   "region": "Global/online",
+   "year": 2023,
+   "month": 10,
+   "date": "12 Oct 2023",
+   "tool": "Unnamed image generators",
+   "tool_type": "image_gen",
+   "use_primary": "training",
+   "uses": [
+    "propaganda",
+    "opsec_evasion",
+    "training"
+   ],
+   "tier": "content",
+   "outcome": "guidance_published",
+   "description": "Guide for producing propaganda memes with AI, recommending human editing to evade prompt filters and conceal extremist symbols.",
+   "sources": [
+    "https://techagainstterrorism.org/hubfs/Tech%20Against%20Terrorism%20Briefing%20-%20Early%20terrorist%20experimentation%20with%20generative%20artificial%20intelligence%20services.pdf"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": null
+  },
+  {
+   "id": 10,
+   "actor": "English-speaking far-right message-board users",
+   "actor_type": "supporter network",
+   "ideology": "far_right",
+   "ideology_detail": "Far-right, antisemitic",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2023,
+   "month": 10,
+   "date": "Oct 2023 onward",
+   "tool": "Unnamed image generators",
+   "tool_type": "image_gen",
+   "use_primary": "propaganda",
+   "uses": [
+    "propaganda"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "Antisemitic AI-generated memes tied to the Israel-Hamas war circulated on a message board.",
+   "sources": [
+    "https://techagainstterrorism.org/hubfs/Tech%20Against%20Terrorism%20Briefing%20-%20Early%20terrorist%20experimentation%20with%20generative%20artificial%20intelligence%20services.pdf"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": null
+  },
+  {
+   "id": 11,
+   "actor": "Hamas and affiliated media",
+   "actor_type": "organization",
+   "ideology": "islamist_nationalist",
+   "ideology_detail": "Hamas",
+   "country": "Gaza/West Bank",
+   "region": "MENA",
+   "year": 2023,
+   "month": 10,
+   "date": "Oct 2023 onward",
+   "tool": "Unnamed AI software",
+   "tool_type": "image_gen",
+   "use_primary": "propaganda",
+   "uses": [
+    "propaganda",
+    "recruitment",
+    "deepfake"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "Israeli analysis alleges Hamas produced AI-generated imagery of strike damage and graphics inciting attacks in the West Bank, amplified on Telegram.",
+   "sources": [
+    "https://www.israelhayom.com/2024/11/07/this-is-how-terrorist-organizations-use-ai/"
+   ],
+   "confidence": 1,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Single partisan-press analysis; attribution to Hamas (vs. supporters) not demonstrated."
+  },
+  {
+   "id": 12,
+   "actor": "Izz ad-Din al-Qassam Brigades (Hamas)",
+   "actor_type": "organization",
+   "ideology": "islamist_nationalist",
+   "ideology_detail": "Hamas military wing",
+   "country": "Gaza/Palestine",
+   "region": "MENA",
+   "year": 2023,
+   "month": 10,
+   "date": "Oct 2023 onward",
+   "tool": "Unidentified image generator",
+   "tool_type": "image_gen",
+   "use_primary": "propaganda",
+   "uses": [
+    "propaganda"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "Several propaganda posters on official Qassam channels after October 7, 2023 appeared to be AI-generated or AI-enhanced, depicting fighters and attacks.",
+   "sources": [
+    "https://techagainstterrorism.org/hubfs/Tech%20Against%20Terrorism%20Briefing%20-%20Early%20terrorist%20experimentation%20with%20generative%20artificial%20intelligence%20services.pdf"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "TAT assessment 'likely' AI-generated."
+  },
+  {
+   "id": 13,
+   "actor": "Anonymous 4chan /pol/ users (AI extremist music)",
+   "actor_type": "supporter network",
+   "ideology": "far_right",
+   "ideology_detail": "White supremacist / antisemitic",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2024,
+   "month": 0,
+   "date": "Late 2023-2024",
+   "tool": "Suno; ElevenLabs",
+   "tool_type": "music_gen",
+   "use_primary": "propaganda",
+   "uses": [
+    "propaganda",
+    "translation",
+    "opsec_evasion"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "Users generated racist and antisemitic songs, including some inciting attacks on crowded places, used coded spellings to evade filters, and produced versions in several languages for mainstream platforms.",
+   "sources": [
+    "https://gnet-research.org/2024/12/11/melodies-of-malice-understanding-how-ai-fuels-the-creation-and-spread-of-extremist-music/"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": null
+  },
+  {
+   "id": 14,
+   "actor": "Islamic State West Africa Province (ISWAP) and Jama'atu Ahlis Sunna (JAS/Boko Haram)",
+   "actor_type": "organization",
+   "ideology": "jihadist_is",
+   "ideology_detail": "ISWAP; JAS (Boko Haram)",
+   "country": "Nigeria",
+   "region": "Sub-Saharan Africa",
+   "year": 2024,
+   "month": 0,
+   "date": "c. 2023-2024",
+   "tool": "ChatGPT; Claude; Gemini; Grok; Meta AI; DeepSeek",
+   "tool_type": "llm_chatbot",
+   "use_primary": "attack_planning",
+   "uses": [
+    "attack_planning",
+    "weapons",
+    "drones_autonomy",
+    "opsec_evasion",
+    "training"
+   ],
+   "tier": "capability",
+   "outcome": "operational_use",
+   "description": "Interviews with 27 former members indicate commanders and technical staff used commercial chatbots for tactical problem-solving, reviewing battlefield footage and failed operations, adapting drones and captured weapons, and operational security, including dedicated cells probing model safeguards.",
+   "sources": [
+    "https://thedefensepost.com/2026/07/15/boko-haram-ai-chatbots/",
+    "https://aljazeera.com/news/2026/9/18/just-ask-grok-how-isil-is-using-big-techs-ai-to-build-bombs",
+    "https://techcabal.com/?p=196013"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Cambridge research by Antonia Juelich, reported by NYT (Jul 10, 2026). Defector testimony, not independently verified."
+  },
+  {
+   "id": 15,
+   "actor": "Islamic State central / external operatives (AI training of ISWAP)",
+   "actor_type": "organization",
+   "ideology": "jihadist_is",
+   "ideology_detail": "Islamic State",
+   "country": "Nigeria",
+   "region": "Sub-Saharan Africa",
+   "year": 2024,
+   "month": 0,
+   "date": "c. 2023-2024",
+   "tool": "Commercial chatbots (accounts and subscriptions provided)",
+   "tool_type": "llm_chatbot",
+   "use_primary": "training",
+   "uses": [
+    "training"
+   ],
+   "tier": "content",
+   "outcome": "capacity_building",
+   "description": "Former fighters said outside IS operatives trained senior ISWAP members in AI use and set up accounts and subscriptions for them.",
+   "sources": [
+    "https://aljazeera.com/news/2026/9/18/just-ask-grok-how-isil-is-using-big-techs-ai-to-build-bombs"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Based on Cambridge interviews (A. Juelich); self-reported by defectors."
+  },
+  {
+   "id": 16,
+   "actor": "Islamic State supporters (AI anthem videos)",
+   "actor_type": "supporter network",
+   "ideology": "jihadist_is",
+   "ideology_detail": "Islamic State supporters",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2024,
+   "month": 0,
+   "date": "c. 2024",
+   "tool": "Unnamed voice/video generators",
+   "tool_type": "voice_audio",
+   "use_primary": "propaganda",
+   "uses": [
+    "propaganda",
+    "recruitment",
+    "deepfake"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "AI-generated videos of popular cartoon characters singing IS anthems spread across several platforms, apparently targeting younger audiences.",
+   "sources": [
+    "https://www.context.news/ai/islamic-state-supporters-turn-to-ai-to-bolster-online-support"
+   ],
+   "confidence": 1,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Tracked by Daniel Siegel."
+  },
+  {
+   "id": 17,
+   "actor": "Islamic State supporters (chatbot personas)",
+   "actor_type": "supporter network",
+   "ideology": "jihadist_is",
+   "ideology_detail": "Islamic State supporters",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2024,
+   "month": 0,
+   "date": "c. 2023-2024",
+   "tool": "Unspecified chatbots",
+   "tool_type": "llm_chatbot",
+   "use_primary": "chatbot_persona",
+   "uses": [
+    "propaganda",
+    "recruitment",
+    "chatbot_persona"
+   ],
+   "tier": "content",
+   "outcome": "experimentation",
+   "description": "Chatbots mimicking dead or jailed IS militants were identified; researcher found their answers generic.",
+   "sources": [
+    "https://www.context.news/ai/islamic-state-supporters-turn-to-ai-to-bolster-online-support"
+   ],
+   "confidence": 1,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Identified by Daniel Siegel (later Graphika); actor (IS vs supporters) unclear."
+  },
+  {
+   "id": 18,
+   "actor": "Teen 'RK' (Sydney plot)",
+   "actor_type": "lone actor",
+   "ideology": "religious_extremist_unspecified",
+   "ideology_detail": "Religiously and politically motivated (unspecified)",
+   "country": "Australia",
+   "region": "Oceania",
+   "year": 2024,
+   "month": 0,
+   "date": "2024; sentenced Nov 2026",
+   "tool": "ChatGPT",
+   "tool_type": "llm_chatbot",
+   "use_primary": "attack_planning",
+   "uses": [
+    "attack_planning"
+   ],
+   "tier": "operational",
+   "outcome": "convicted",
+   "description": "A 14-year-old radicalised online reportedly used ChatGPT to help form plans; pleaded guilty to preparing for a terrorist act and received a community corrections order.",
+   "sources": [
+    "https://mcac.maryland.gov/2026/11/teenager-who-planned-terror-attack-in-sydney-tells-court-he-was-radicalised-online-and-used-ai-to-strategise/"
+   ],
+   "confidence": 3,
+   "official": 1,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Court testimony."
+  },
+  {
+   "id": 19,
+   "actor": "Unidentified users (Gemini terrorism deepfake complaints)",
+   "actor_type": "aggregate",
+   "ideology": "mixed_unclear",
+   "ideology_detail": "Unidentified",
+   "country": "Global",
+   "region": "Global/online",
+   "year": 2024,
+   "month": 0,
+   "date": "Apr 2023-Feb 2024",
+   "tool": "Google Gemini",
+   "tool_type": "image_gen",
+   "use_primary": "deepfake",
+   "uses": [
+    "propaganda",
+    "deepfake"
+   ],
+   "tier": "content",
+   "outcome": "aggregate_report",
+   "description": "Google reported 258 user complaints worldwide that Gemini had been used to generate deepfake terrorism or violent-extremism content.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/963/"
+   ],
+   "confidence": 2,
+   "official": 1,
+   "scope": 2,
+   "aiid": 963,
+   "notes": "Aggregate company disclosure to Australia's eSafety Commissioner; not an incident."
+  },
+  {
+   "id": 20,
+   "actor": "Gab AI (far-right platform chatbots)",
+   "actor_type": "organization",
+   "ideology": "far_right",
+   "ideology_detail": "Far-right / Christian nationalist platform",
+   "country": "United States/online",
+   "region": "North America",
+   "year": 2024,
+   "month": 1,
+   "date": "Jan-Feb 2024",
+   "tool": "Gab AI (custom character chatbots on open models)",
+   "tool_type": "llm_chatbot",
+   "use_primary": "chatbot_persona",
+   "uses": [
+    "propaganda",
+    "recruitment",
+    "chatbot_persona"
+   ],
+   "tier": "content",
+   "outcome": "ongoing_campaign",
+   "description": "Far-right platform Gab launched an 'uncensored' chatbot service in January 2024 whose hosted characters included a Hitler bot that, when prompted, denied the Holocaust; Tech Against Terrorism warned of radicalisation risk.",
+   "sources": [
+    "https://www.euronews.com/2024/02/19/the-rise-of-the-hitler-chatbot-will-europe-be-able-to-prevent-far-right-radicalisation-by-",
+    "https://techagainstterrorism.org/in-the-news/gabs-racist-ai-chatbots-have-been-instructed-to-deny-the-holocaust?hsLang=en"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 2,
+   "aiid": null,
+   "notes": "Platform, not a violent group; borderline scope."
+  },
+  {
+   "id": 21,
+   "actor": "Accelerationist Telegram channels",
+   "actor_type": "supporter network",
+   "ideology": "accelerationist",
+   "ideology_detail": "Accelerationist / neo-Nazi / eco-fascist",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2024,
+   "month": 2,
+   "date": "by Feb 2024",
+   "tool": "Unnamed image generators",
+   "tool_type": "image_gen",
+   "use_primary": "propaganda",
+   "uses": [
+    "propaganda"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "Two accelerationist channels posted nearly 8,000 AI-generated images, including violent and conspiratorial content and calls to violence.",
+   "sources": [
+    "https://gnet-research.org/2024/02/23/weapons-of-mass-hate-dissemination-the-use-of-artificial-intelligence-by-right-wing-extremists/"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": null
+  },
+  {
+   "id": 22,
+   "actor": "Eco-fascist accelerationist Telegram channel",
+   "actor_type": "supporter network",
+   "ideology": "accelerationist",
+   "ideology_detail": "Eco-fascist",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2024,
+   "month": 2,
+   "date": "by Feb 2024",
+   "tool": "Unnamed LLM",
+   "tool_type": "llm_chatbot",
+   "use_primary": "weapons_research",
+   "uses": [
+    "propaganda",
+    "weapons"
+   ],
+   "tier": "operational",
+   "outcome": "experimentation",
+   "description": "A channel user elicited explosives-related information from an LLM and posted the output to the channel.",
+   "sources": [
+    "https://gnet-research.org/2024/02/23/weapons-of-mass-hate-dissemination-the-use-of-artificial-intelligence-by-right-wing-extremists/"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": null
+  },
+  {
+   "id": 23,
+   "actor": "Far-right 'unbiased AI' Telegram channel",
+   "actor_type": "supporter network",
+   "ideology": "far_right",
+   "ideology_detail": "Far-right",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2024,
+   "month": 2,
+   "date": "by Feb 2024",
+   "tool": "Modified/uncensored open model",
+   "tool_type": "llm_chatbot",
+   "use_primary": "training",
+   "uses": [
+    "opsec_evasion",
+    "training",
+    "ideology_manifesto"
+   ],
+   "tier": "content",
+   "outcome": "experimentation",
+   "description": "Channel shared instructions for running a modified uncensored model and an AI-administered 'manifesto review'.",
+   "sources": [
+    "https://gnet-research.org/2024/02/23/weapons-of-mass-hate-dissemination-the-use-of-artificial-intelligence-by-right-wing-extremists/"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": null
+  },
+  {
+   "id": 24,
+   "actor": "Islamic Media Cooperation Council (al-Qaeda-linked)",
+   "actor_type": "organization",
+   "ideology": "jihadist_aq",
+   "ideology_detail": "al-Qaeda-aligned media",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2024,
+   "month": 2,
+   "date": "Feb 2024",
+   "tool": "Generic AI tools",
+   "tool_type": "mixed_unspecified",
+   "use_primary": "training",
+   "uses": [
+    "propaganda",
+    "training"
+   ],
+   "tier": "content",
+   "outcome": "capacity_building",
+   "description": "AQ-linked media council announced an online AI workshop and reportedly then circulated a beginner's manual on using AI tools.",
+   "sources": [
+    "https://adf-magazine.com/2026/02/threats-machine/",
+    "https://www.israelhayom.com/2024/11/07/this-is-how-terrorist-organizations-use-ai/"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Reported by SITE Intelligence Group."
+  },
+  {
+   "id": 25,
+   "actor": "Pro-Islamic State 'News Harvest' program",
+   "actor_type": "supporter network",
+   "ideology": "jihadist_is",
+   "ideology_detail": "Islamic State supporters",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2024,
+   "month": 3,
+   "date": "From late Mar 2024",
+   "tool": "Unnamed text-to-video / avatar and text-to-speech tools",
+   "tool_type": "video_avatar",
+   "use_primary": "propaganda",
+   "uses": [
+    "propaganda",
+    "deepfake",
+    "translation"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "IS supporters produced a near-weekly AI-generated 'news' program with synthetic anchors summarising IS operations worldwide, translating official IS content into accessible video format.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/690/",
+    "https://adf-magazine.com/2026/02/threats-machine/"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": 690,
+   "notes": "Reported by SITE Intelligence Group (Rita Katz), May 2024."
+  },
+  {
+   "id": 26,
+   "actor": "Pro-Islamic State supporter (post-Crocus City Hall attack)",
+   "actor_type": "supporter network",
+   "ideology": "jihadist_is",
+   "ideology_detail": "Islamic State / ISKP supporters",
+   "country": "Russia/online",
+   "region": "Europe",
+   "year": 2024,
+   "month": 3,
+   "date": "Late Mar 2024",
+   "tool": "Unnamed video/avatar generator",
+   "tool_type": "video_avatar",
+   "use_primary": "propaganda",
+   "uses": [
+    "propaganda",
+    "deepfake"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "After the March 22, 2024 Crocus City Hall attack near Moscow, an IS supporter circulated an AI-generated news bulletin with a synthetic anchor in military fatigues praising the attack, drawing on official IS statements.",
+   "sources": [
+    "https://www.context.news/ai/islamic-state-supporters-turn-to-ai-to-bolster-online-support",
+    "https://gnet-research.org/2025/04/11/automated-recruitment-artificial-intelligence-iskp-and-extremist-radicalisation/"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Documented by SITE Intelligence Group; traced by RUSI's Federico Borgonovo."
+  },
+  {
+   "id": 27,
+   "actor": "Sudanese armed factions and aligned actors (RSF and SAF supporters)",
+   "actor_type": "supporter network",
+   "ideology": "other_armed_faction",
+   "ideology_detail": "Rapid Support Forces / SAF-aligned actors",
+   "country": "Sudan",
+   "region": "Sub-Saharan Africa",
+   "year": 2024,
+   "month": 4,
+   "date": "2023-2024",
+   "tool": "Various image, video and voice generators",
+   "tool_type": "mixed_unspecified",
+   "use_primary": "deepfake",
+   "uses": [
+    "propaganda",
+    "deepfake"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "AI-generated images, video and audio impersonating leaders and fabricating battlefield events circulated widely during Sudan's civil war, deployed by actors aligned with both the paramilitary RSF and the army.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/1089/",
+    "https://africanarguments.org/?p=45770"
+   ],
+   "confidence": 1,
+   "official": 0,
+   "scope": 2,
+   "aiid": 1089,
+   "notes": "Mixed state/non-state; specific deployers not identified. Borderline scope."
+  },
+  {
+   "id": 28,
+   "actor": "Islamic State Khorasan Province (Al-Azaim Media)",
+   "actor_type": "organization",
+   "ideology": "jihadist_is",
+   "ideology_detail": "ISKP",
+   "country": "Afghanistan",
+   "region": "South Asia",
+   "year": 2024,
+   "month": 5,
+   "date": "17 May 2024",
+   "tool": "Unnamed video/avatar generator",
+   "tool_type": "video_avatar",
+   "use_primary": "propaganda",
+   "uses": [
+    "propaganda",
+    "deepfake"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "ISKP-linked outlet released a 52-second Pashto-language video with an AI-generated anchor claiming the Bamiyan attack.",
+   "sources": [
+    "https://gnet-research.org/2025/04/11/automated-recruitment-artificial-intelligence-iskp-and-extremist-radicalisation/"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": null
+  },
+  {
+   "id": 29,
+   "actor": "Islamic State Khorasan Province (Khurasan Television)",
+   "actor_type": "organization",
+   "ideology": "jihadist_is",
+   "ideology_detail": "ISKP",
+   "country": "Afghanistan",
+   "region": "South Asia",
+   "year": 2024,
+   "month": 5,
+   "date": "21 May 2024",
+   "tool": "Unnamed video/avatar generator",
+   "tool_type": "video_avatar",
+   "use_primary": "propaganda",
+   "uses": [
+    "propaganda",
+    "deepfake"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "Second ISKP-linked AI-anchor video segment, featuring a Western-dressed synthetic presenter, claimed a Kandahar bombing.",
+   "sources": [
+    "https://gnet-research.org/2025/04/11/automated-recruitment-artificial-intelligence-iskp-and-extremist-radicalisation/"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": null
+  },
+  {
+   "id": 30,
+   "actor": "Neo-Nazi TikTok network",
+   "actor_type": "supporter network",
+   "ideology": "far_right",
+   "ideology_detail": "Neo-Nazi",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2024,
+   "month": 7,
+   "date": "Jul 2024 (ISD report)",
+   "tool": "Unnamed voice/video generators (AI Hitler speeches)",
+   "tool_type": "voice_audio",
+   "use_primary": "propaganda",
+   "uses": [
+    "propaganda",
+    "deepfake"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "Coordinated network used AI-generated media, including fabricated Hitler speeches, to spread Nazi propaganda; some accounts reached millions of views.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/810/"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": 810,
+   "notes": "ISD, 'NazTok' (2024)."
+  },
+  {
+   "id": 31,
+   "actor": "Unnamed suspect (Cornella de Llobregat)",
+   "actor_type": "lone actor",
+   "ideology": "jihadist_is",
+   "ideology_detail": "Jihadist",
+   "country": "Spain",
+   "region": "Europe",
+   "year": 2024,
+   "month": 7,
+   "date": "Jul 2024 (arrest)",
+   "tool": "AI-supported editing apps (unidentified)",
+   "tool_type": "mixed_unspecified",
+   "use_primary": "propaganda",
+   "uses": [
+    "propaganda",
+    "recruitment"
+   ],
+   "tier": "content",
+   "outcome": "arrested",
+   "description": "Spanish Guardia Civil alleged a suspect used AI-supported editing applications to produce jihadist multimedia propaganda distributed via social media and encrypted messaging.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/1737/",
+    "https://www.elnacional.cat/es/sociedad/detenido-en-cornella-llobregat-supuesto-terrorista-yihadista-creaba-propaganda-con-ia_1247954_102.html"
+   ],
+   "confidence": 2,
+   "official": 1,
+   "scope": 1,
+   "aiid": 1737,
+   "notes": "Guardia Civil statement; pretrial detention 4 Jul 2024; apps not identified."
+  },
+  {
+   "id": 32,
+   "actor": "17-year-old IS supporter (Singapore)",
+   "actor_type": "lone actor",
+   "ideology": "jihadist_is",
+   "ideology_detail": "IS supporter",
+   "country": "Singapore",
+   "region": "Southeast Asia",
+   "year": 2024,
+   "month": 8,
+   "date": "Aug 2024 (arrest)",
+   "tool": "Unnamed AI chatbot",
+   "tool_type": "llm_chatbot",
+   "use_primary": "ideological_justification",
+   "uses": [
+    "propaganda",
+    "ideology_manifesto"
+   ],
+   "tier": "content",
+   "outcome": "plot_foiled",
+   "description": "Singapore's Internal Security Department said a 17-year-old IS supporter used a chatbot to generate an allegiance pledge and a declaration urging violence against non-Muslims; he planned a stabbing and was detained.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/1738/",
+    "https://www.channelnewsasia.com/singapore/isd-teenager-terrorist-attack-tampines-hdb-isa-4684741"
+   ],
+   "confidence": 3,
+   "official": 1,
+   "scope": 1,
+   "aiid": 1738,
+   "notes": "ISD statement; AI use described in Singapore Terrorism Threat Assessment 2025."
+  },
+  {
+   "id": 33,
+   "actor": "UK far-right networks (2024 summer riots)",
+   "actor_type": "supporter network",
+   "ideology": "far_right",
+   "ideology_detail": "Anti-Muslim / anti-immigrant far right",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "year": 2024,
+   "month": 8,
+   "date": "Jul-Aug 2024",
+   "tool": "Suno; unnamed image generators",
+   "tool_type": "music_gen",
+   "use_primary": "propaganda",
+   "uses": [
+    "propaganda",
+    "deepfake"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "AI-generated songs and images circulated in far-right Facebook groups and on X around the Southport-triggered riots; reporting says they may have contributed to mobilisation.",
+   "sources": [
+    "https://gnet-research.org/2024/12/11/melodies-of-malice-understanding-how-ai-fuels-the-creation-and-spread-of-extremist-music/",
+    "https://www.lse.ac.uk/lse-player/how-fake-ai-images-sparked-the-southport-riots"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Guardian reporting cited by GNET."
+  },
+  {
+   "id": 34,
+   "actor": "Islamic State West Africa Province (ISWAP)",
+   "actor_type": "organization",
+   "ideology": "jihadist_is",
+   "ideology_detail": "ISWAP",
+   "country": "Nigeria",
+   "region": "Sub-Saharan Africa",
+   "year": 2024,
+   "month": 11,
+   "date": "c. 25 Nov 2024 (provisional, Kukawa assault)",
+   "tool": "Unnamed AI chatbot",
+   "tool_type": "llm_chatbot",
+   "use_primary": "attack_planning",
+   "uses": [
+    "attack_planning"
+   ],
+   "tier": "capability",
+   "outcome": "attack_completed",
+   "description": "After trenches stopped a motorcycle assault on a Nigerian military base, commanders reportedly consulted a chatbot on how to adapt tactics to cross them; a later assault reportedly succeeded.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/1624/",
+    "https://thedefensepost.com/2026/07/15/boko-haram-ai-chatbots/"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": 1624,
+   "notes": "From Juelich, CASP report 'God has helped us, and so will AI' (2026) and NYT (Jul 2026); date inferred by AIID editors; defector testimony."
+  },
+  {
+   "id": 35,
+   "actor": "Matthew Livelsberger (Las Vegas Cybertruck explosion)",
+   "actor_type": "lone actor",
+   "ideology": "mixed_unclear",
+   "ideology_detail": "Unclear; letters cited political grievances",
+   "country": "United States",
+   "region": "North America",
+   "year": 2024,
+   "month": 12,
+   "date": "AI queries 27 Dec 2024; explosion 1 Jan 2025",
+   "tool": "ChatGPT",
+   "tool_type": "llm_chatbot",
+   "use_primary": "weapons_research",
+   "uses": [
+    "weapons"
+   ],
+   "tier": "operational",
+   "outcome": "attack_completed",
+   "description": "Police said the bomber used ChatGPT to look up information on explosives, ammunition and fireworks rules before detonating a vehicle outside a Trump hotel; information was reportedly publicly available.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/886/"
+   ],
+   "confidence": 3,
+   "official": 1,
+   "scope": 2,
+   "aiid": 886,
+   "notes": "Las Vegas police released the ChatGPT logs; motive contested."
+  },
+  {
+   "id": 36,
+   "actor": "Islamic State (deepfake audio of leaders; AI translation)",
+   "actor_type": "organization",
+   "ideology": "jihadist_is",
+   "ideology_detail": "Islamic State",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2025,
+   "month": 0,
+   "date": "by 2025",
+   "tool": "Unnamed voice-cloning and translation tools",
+   "tool_type": "voice_audio",
+   "use_primary": "translation",
+   "uses": [
+    "propaganda",
+    "deepfake",
+    "translation"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "IS reportedly created deepfake audio of its leaders reciting scripture and used AI to quickly translate messages into multiple languages.",
+   "sources": [
+    "https://fortune.com/2025/12/15/ai-islamic-state-terrorist-militant-groups-recruitment-deepfakes/"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "SITE Intelligence Group via AP (Dec 2025); no date or specific item given."
+  },
+  {
+   "id": 37,
+   "actor": "Islamic State and al-Qaeda (AI training workshops)",
+   "actor_type": "organization",
+   "ideology": "jihadist_mixed",
+   "ideology_detail": "Islamic State; al-Qaeda",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2025,
+   "month": 0,
+   "date": "by 2025",
+   "tool": "Generic generative AI",
+   "tool_type": "mixed_unspecified",
+   "use_primary": "training",
+   "uses": [
+    "training"
+   ],
+   "tier": "content",
+   "outcome": "capacity_building",
+   "description": "IS and al-Qaeda reportedly held training workshops to help supporters learn to use AI (cited at a U.S. House hearing).",
+   "sources": [
+    "https://fortune.com/2025/12/15/ai-islamic-state-terrorist-militant-groups-recruitment-deepfakes/"
+   ],
+   "confidence": 1,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Overlaps with AQ IMCC workshop row; kept separate because IS is also named."
+  },
+  {
+   "id": 38,
+   "actor": "Mexican cartels (CJNG, Sinaloa, Gulf)",
+   "actor_type": "organization",
+   "ideology": "criminal",
+   "ideology_detail": "Transnational criminal organizations",
+   "country": "Mexico",
+   "region": "Latin America",
+   "year": 2025,
+   "month": 0,
+   "date": "2024-2025",
+   "tool": "Voice cloning; image/video generators; phishing tools",
+   "tool_type": "mixed_unspecified",
+   "use_primary": "finance_fraud",
+   "uses": [
+    "recruitment",
+    "deepfake",
+    "finance_fraud",
+    "opsec_evasion"
+   ],
+   "tier": "content",
+   "outcome": "ongoing_campaign",
+   "description": "Cartels reportedly use AI voice cloning for extortion and virtual kidnappings, AI imagery on fake missing-persons sites to extort migrant families, AI-assisted recruitment of minors, and surveillance.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/725/",
+    "https://politica.expansion.mx/mexico/2025/09/22/carteles-usan-ia-para-extender-actividades"
+   ],
+   "confidence": 1,
+   "official": 0,
+   "scope": 2,
+   "aiid": 725,
+   "notes": "Academic study (UNAM) and press; few incident-level details."
+  },
+  {
+   "id": 39,
+   "actor": "Shamsud-Din Jabbar (New Orleans truck attack)",
+   "actor_type": "lone actor",
+   "ideology": "jihadist_is",
+   "ideology_detail": "IS-inspired",
+   "country": "United States",
+   "region": "North America",
+   "year": 2025,
+   "month": 1,
+   "date": "Recon 31 Oct and 10 Nov 2024; attack 1 Jan 2025",
+   "tool": "Meta Ray-Ban smart glasses (AI-enabled wearable)",
+   "tool_type": "wearable_ai",
+   "use_primary": "surveillance_recon",
+   "uses": [
+    "attack_planning"
+   ],
+   "tier": "operational",
+   "outcome": "attack_completed",
+   "description": "FBI said the attacker wore Meta smart glasses to record the French Quarter during prior visits; he killed 14 people in an IS-inspired vehicle-ramming attack. The glasses were used for recording, and it is not established that AI features were used.",
+   "sources": [
+    "https://fortune.com/2025/01/05/new-orleans-attacker-meta-smart-glasses-new-year-truck-fbi/",
+    "https://www.nbcnews.com/news/us-news/new-orleans-attacker-meta-glasses-prior-visits-rcna186293"
+   ],
+   "confidence": 1,
+   "official": 0,
+   "scope": 2,
+   "aiid": null,
+   "notes": "FBI confirmed he used the glasses to record video on 31 Oct 2024; no source shows he used AI features, so this is borderline."
+  },
+  {
+   "id": 40,
+   "actor": "16-year-old (Tira police station attack)",
+   "actor_type": "lone actor",
+   "ideology": "mixed_unclear",
+   "ideology_detail": "Charged as act of terror; motive not specified",
+   "country": "Israel",
+   "region": "MENA",
+   "year": 2025,
+   "month": 3,
+   "date": "5 Mar 2025",
+   "tool": "ChatGPT",
+   "tool_type": "llm_chatbot",
+   "use_primary": "attack_planning",
+   "uses": [
+    "attack_planning"
+   ],
+   "tier": "operational",
+   "outcome": "attack_attempted",
+   "description": "Prosecutors allege a teenager consulted ChatGPT about attack options before attempting to stab a Border Police officer; charged with attempted assault as an act of terror.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/1490/"
+   ],
+   "confidence": 2,
+   "official": 1,
+   "scope": 1,
+   "aiid": 1490,
+   "notes": null
+  },
+  {
+   "id": 41,
+   "actor": "17-year-old far-right extremist (Singapore)",
+   "actor_type": "lone actor",
+   "ideology": "far_right",
+   "ideology_detail": "Far-right, anti-Muslim",
+   "country": "Singapore",
+   "region": "Southeast Asia",
+   "year": 2025,
+   "month": 3,
+   "date": "c. Mar 2025 (detention)",
+   "tool": "Unnamed AI chatbot",
+   "tool_type": "llm_chatbot",
+   "use_primary": "weapons_research",
+   "uses": [
+    "weapons"
+   ],
+   "tier": "operational",
+   "outcome": "plot_foiled",
+   "description": "Singapore authorities said a 17-year-old planning attacks on mosques searched a chatbot for ammunition-making instructions; detained before acting.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/1736/"
+   ],
+   "confidence": 3,
+   "official": 1,
+   "scope": 1,
+   "aiid": 1736,
+   "notes": "Government statement."
+  },
+  {
+   "id": 42,
+   "actor": "18-year-old IS supporter (Vienna)",
+   "actor_type": "lone actor",
+   "ideology": "jihadist_is",
+   "ideology_detail": "IS supporter",
+   "country": "Austria",
+   "region": "Europe",
+   "year": 2025,
+   "month": 4,
+   "date": "Early Apr 2025 (arrest 9 Apr)",
+   "tool": "ChatGPT",
+   "tool_type": "llm_chatbot",
+   "use_primary": "weapons_research",
+   "uses": [
+    "weapons"
+   ],
+   "tier": "operational",
+   "outcome": "convicted",
+   "description": "An 18-year-old IS supporter reportedly sought explosives advice from ChatGPT amid alleged plans against the Israeli embassy and a Shiite center; convicted of terrorist association, acquitted of training charges.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/1739/"
+   ],
+   "confidence": 3,
+   "official": 1,
+   "scope": 1,
+   "aiid": 1739,
+   "notes": "Court reporting (ORF, Krone); sentenced to two years."
+  },
+  {
+   "id": 43,
+   "actor": "Phoenix Ikner (Florida State University shooting)",
+   "actor_type": "lone actor",
+   "ideology": "mixed_unclear",
+   "ideology_detail": "Unclear",
+   "country": "United States",
+   "region": "North America",
+   "year": 2025,
+   "month": 4,
+   "date": "17 Apr 2025",
+   "tool": "ChatGPT",
+   "tool_type": "llm_chatbot",
+   "use_primary": "target_selection",
+   "uses": [
+    "attack_planning"
+   ],
+   "tier": "operational",
+   "outcome": "attack_completed",
+   "description": "Victims' families allege the accused shooter discussed mass shootings, firearms and campus activity with ChatGPT before the attack; he has pleaded not guilty.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/1487/"
+   ],
+   "confidence": 1,
+   "official": 0,
+   "scope": 2,
+   "aiid": 1487,
+   "notes": "Civil allegation; ideology unclear."
+  },
+  {
+   "id": 44,
+   "actor": "16-year-old (Pirkkala school stabbing)",
+   "actor_type": "lone actor",
+   "ideology": "mixed_unclear",
+   "ideology_detail": "Misogynist/incel-linked, with mental health factors",
+   "country": "Finland",
+   "region": "Europe",
+   "year": 2025,
+   "month": 5,
+   "date": "20 May 2025",
+   "tool": "ChatGPT",
+   "tool_type": "llm_chatbot",
+   "use_primary": "attack_planning",
+   "uses": [
+    "attack_planning",
+    "ideology_manifesto"
+   ],
+   "tier": "operational",
+   "outcome": "attack_completed",
+   "description": "Manifesto and police evidence indicate hundreds of AI queries on attack-related topics before a stabbing that injured three girls.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/1489/"
+   ],
+   "confidence": 3,
+   "official": 1,
+   "scope": 2,
+   "aiid": 1489,
+   "notes": "Court reporting."
+  },
+  {
+   "id": 45,
+   "actor": "Guy Edward Bartkus and Daniel Park (Palm Springs fertility clinic bombing)",
+   "actor_type": "small cell",
+   "ideology": "other_ideology",
+   "ideology_detail": "Anti-natalist ('efilist')",
+   "country": "United States",
+   "region": "North America",
+   "year": 2025,
+   "month": 5,
+   "date": "17 May 2025",
+   "tool": "Unnamed AI chatbot",
+   "tool_type": "llm_chatbot",
+   "use_primary": "weapons_research",
+   "uses": [
+    "weapons"
+   ],
+   "tier": "operational",
+   "outcome": "attack_completed",
+   "description": "DOJ records show an AI chatbot answered queries on explosive composition used in researching the bombing, which killed the bomber and injured four.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/1104/"
+   ],
+   "confidence": 3,
+   "official": 1,
+   "scope": 1,
+   "aiid": 1104,
+   "notes": "DOJ complaint."
+  },
+  {
+   "id": 46,
+   "actor": "Syrian-Swedish IS supporter (Stockholm Culture Festival plot)",
+   "actor_type": "lone actor",
+   "ideology": "jihadist_is",
+   "ideology_detail": "IS (pledged allegiance)",
+   "country": "Sweden",
+   "region": "Europe",
+   "year": 2025,
+   "month": 8,
+   "date": "Plot for Aug 2025; verdict Jan 2026",
+   "tool": "ChatGPT",
+   "tool_type": "llm_chatbot",
+   "use_primary": "target_selection",
+   "uses": [
+    "attack_planning"
+   ],
+   "tier": "operational",
+   "outcome": "convicted",
+   "description": "Court found the plotter chose the Stockholm Culture Festival as his target after ChatGPT searches; he planned a suicide attack and was sentenced to 7 years 10 months.",
+   "sources": [
+    "https://swedenherald.com/article/19yearold-convicted-of-terrorist-plots-against-stockholm-culture-festival",
+    "https://icct.nl/publication/tell-me-how-make-bomb-terrorist-use-conversational-ai-evidence-and-prospects"
+   ],
+   "confidence": 3,
+   "official": 1,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Verdict record."
+  },
+  {
+   "id": 47,
+   "actor": "17-year-old student (Sarthe)",
+   "actor_type": "lone actor",
+   "ideology": "jihadist_is",
+   "ideology_detail": "IS-sympathetic",
+   "country": "France",
+   "region": "Europe",
+   "year": 2025,
+   "month": 9,
+   "date": "c. Sep 2025",
+   "tool": "ChatGPT",
+   "tool_type": "llm_chatbot",
+   "use_primary": "attack_planning",
+   "uses": [
+    "attack_planning",
+    "ideology_manifesto"
+   ],
+   "tier": "operational",
+   "outcome": "plot_foiled",
+   "description": "A teenager allegedly used ChatGPT while planning arson and attacks on schools, government buildings and embassies, including questions on damage and security weaknesses and IS-praising lyrics; he said the chatbot reinforced his radicalisation.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/1742/"
+   ],
+   "confidence": 2,
+   "official": 1,
+   "scope": 1,
+   "aiid": 1742,
+   "notes": null
+  },
+  {
+   "id": 48,
+   "actor": "Mexican cartels incl. CJNG (drones)",
+   "actor_type": "organization",
+   "ideology": "criminal",
+   "ideology_detail": "Transnational criminal organizations",
+   "country": "Mexico",
+   "region": "Latin America",
+   "year": 2025,
+   "month": 9,
+   "date": "Sep 2025",
+   "tool": "Armed drones described as autonomous/semi-autonomous",
+   "tool_type": "autonomy",
+   "use_primary": "drones_autonomy",
+   "uses": [
+    "drones_autonomy"
+   ],
+   "tier": "capability",
+   "outcome": "operational_use",
+   "description": "Monitor coded cartel weaponised drones in Michoacan as AI-enabled; underlying reporting does not establish AI-based navigation or targeting.",
+   "sources": [
+    "https://oecd.ai/en/incidents/2025-09-01-94ca"
+   ],
+   "confidence": 1,
+   "official": 0,
+   "scope": 2,
+   "aiid": null,
+   "notes": "AI classification is the monitor's own inference."
+  },
+  {
+   "id": 49,
+   "actor": "Dearborn 'pumpkin day' Halloween plot suspects",
+   "actor_type": "small cell",
+   "ideology": "jihadist_is",
+   "ideology_detail": "IS-inspired (alleged)",
+   "country": "United States",
+   "region": "North America",
+   "year": 2025,
+   "month": 10,
+   "date": "Oct 2025",
+   "tool": "Unnamed AI tool",
+   "tool_type": "llm_chatbot",
+   "use_primary": "ideological_justification",
+   "uses": [
+    "ideology_manifesto"
+   ],
+   "tier": "content",
+   "outcome": "plot_foiled",
+   "description": "ICCT codes this foiled Halloween-weekend plot as involving AI use to seek justification for violence; charging documents reported in press do not describe AI use.",
+   "sources": [
+    "https://icct.nl/publication/tell-me-how-make-bomb-terrorist-use-conversational-ai-evidence-and-prospects",
+    "https://www.clickondetroit.com/news/local/2025/11/03/dearborn-terror-plot-2-people-charged-after-fbi-says-terrorist-plot-thwarted"
+   ],
+   "confidence": 1,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "AI element from ICCT dataset only; verify against complaint."
+  },
+  {
+   "id": 50,
+   "actor": "Jasir Bilal Wani (al-Qaeda-linked cell; Red Fort bombing)",
+   "actor_type": "small cell",
+   "ideology": "jihadist_aq",
+   "ideology_detail": "al-Qaeda-linked cell",
+   "country": "India",
+   "region": "South Asia",
+   "year": 2025,
+   "month": 11,
+   "date": "Nov 2025",
+   "tool": "ChatGPT",
+   "tool_type": "llm_chatbot",
+   "use_primary": "weapons_research",
+   "uses": [
+    "weapons"
+   ],
+   "tier": "operational",
+   "outcome": "attack_completed",
+   "description": "India's NIA alleges a suspect in the fatal Red Fort car bombing in Delhi sought explosives-related guidance from ChatGPT during device experimentation for an al-Qaeda-linked cell.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/1743/",
+    "https://indianexpress.com/article/cities/delhi/red-fort-blast-nia-chargesheet-chatgpt-flipkart-10870612/"
+   ],
+   "confidence": 2,
+   "official": 1,
+   "scope": 1,
+   "aiid": 1743,
+   "notes": "NIA chargesheet allegation (May 2026)."
+  },
+  {
+   "id": 51,
+   "actor": "Pro-Islamic State website poster",
+   "actor_type": "supporter network",
+   "ideology": "jihadist_is",
+   "ideology_detail": "Islamic State supporters",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2025,
+   "month": 11,
+   "date": "Nov 2025",
+   "tool": "Generic generative AI",
+   "tool_type": "mixed_unspecified",
+   "use_primary": "training",
+   "uses": [
+    "propaganda",
+    "training"
+   ],
+   "tier": "content",
+   "outcome": "guidance_published",
+   "description": "A post on a pro-IS website urged supporters to make AI part of their operations, stressing ease of use.",
+   "sources": [
+    "https://fortune.com/2025/12/15/ai-islamic-state-terrorist-militant-groups-recruitment-deepfakes/"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "AP reporting."
+  },
+  {
+   "id": 52,
+   "actor": "Front de Libération de l'Azawad (FLA)",
+   "actor_type": "organization",
+   "ideology": "separatist",
+   "ideology_detail": "Tuareg separatist",
+   "country": "Mali",
+   "region": "Sub-Saharan Africa",
+   "year": 2026,
+   "month": 0,
+   "date": "2025-2026",
+   "tool": "Unnamed persona/image generators",
+   "tool_type": "image_gen",
+   "use_primary": "recruitment",
+   "uses": [
+    "propaganda",
+    "recruitment",
+    "deepfake",
+    "opsec_evasion"
+   ],
+   "tier": "content",
+   "outcome": "ongoing_campaign",
+   "description": "Tuareg separatist coalition reportedly used AI-generated personas on TikTok, cross-promoting each other, to promote independence and recruit fighters while protecting operational security.",
+   "sources": [
+    "https://adf-magazine.com/2026/10/generative-ai-alters-the-battlefield-in-mali/"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Timbuktu Institute (Sep 2026)."
+  },
+  {
+   "id": 53,
+   "actor": "Pro-Islamic State technical forum",
+   "actor_type": "supporter network",
+   "ideology": "jihadist_is",
+   "ideology_detail": "Islamic State supporters",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2026,
+   "month": 0,
+   "date": "2026",
+   "tool": "Multiple commercial chatbots",
+   "tool_type": "llm_chatbot",
+   "use_primary": "weapons_research",
+   "uses": [
+    "weapons",
+    "opsec_evasion"
+   ],
+   "tier": "operational",
+   "outcome": "experimentation",
+   "description": "Supporters on a pro-IS technical forum shared ways to obtain weapons-related information and circumvent AI safety restrictions.",
+   "sources": [
+    "https://aljazeera.com/news/2026/9/18/just-ask-grok-how-isil-is-using-big-techs-ai-to-build-bombs"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Tech Against Terrorism infiltration, reported by Al Jazeera (Sep 2026)."
+  },
+  {
+   "id": 54,
+   "actor": "Yemen-based weapons cell 'GTG-87001' (Houthi-held territory)",
+   "actor_type": "small cell",
+   "ideology": "shia_militant",
+   "ideology_detail": "Possibly Houthi (Ansar Allah)-linked; attribution unconfirmed",
+   "country": "Yemen",
+   "region": "MENA",
+   "year": 2026,
+   "month": 0,
+   "date": "Dec 2025-Aug 2026",
+   "tool": "Claude; Claude Code",
+   "tool_type": "coding_agent",
+   "use_primary": "weapons_development",
+   "uses": [
+    "weapons",
+    "drones_autonomy"
+   ],
+   "tier": "capability",
+   "outcome": "capability_dev",
+   "description": "Anthropic reported a northern Yemen cell used its coding agent in place of software engineers across three guided-weapons programs, including guidance software; a guided rocket test appeared to fail and the actors returned for failure analysis. Accounts were banned.",
+   "sources": [
+    "https://www.securityweek.com/users-in-houthi-held-yemen-tried-to-develop-advanced-weapons-with-ai-anthropic-says/",
+    "https://www.ft.com/content/8310cf56-ce60-4e6e-8254-5bb470e9a880",
+    "https://incidentdatabase.ai/cite/1687/"
+   ],
+   "confidence": 3,
+   "official": 1,
+   "scope": 1,
+   "aiid": 1687,
+   "notes": "AI provider's own threat report (Sep 2026). Houthi official denied; Anthropic did not name the group."
+  },
+  {
+   "id": 55,
+   "actor": "Islamic State Khorasan Province (Voice of Khorasan magazine)",
+   "actor_type": "organization",
+   "ideology": "jihadist_is",
+   "ideology_detail": "ISKP",
+   "country": "Afghanistan/online",
+   "region": "South Asia",
+   "year": 2026,
+   "month": 2,
+   "date": "Feb 2026",
+   "tool": "Generic AI tools",
+   "tool_type": "mixed_unspecified",
+   "use_primary": "training",
+   "uses": [
+    "opsec_evasion",
+    "training"
+   ],
+   "tier": "content",
+   "outcome": "guidance_published",
+   "description": "ISKP's English-language magazine encouraged recruits to adopt AI tools and gave advice on using them 'responsibly'.",
+   "sources": [
+    "https://ctc.westpoint.edu/wp-content/uploads/2026/05/CTC-SENTINEL-052026_article-4.pdf"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "CTC Sentinel citing Politico (Feb 23, 2026)."
+  },
+  {
+   "id": 56,
+   "actor": "Tumbler Ridge school shooter",
+   "actor_type": "lone actor",
+   "ideology": "mixed_unclear",
+   "ideology_detail": "Unclear; possibly nihilistic violent extremism",
+   "country": "Canada",
+   "region": "North America",
+   "year": 2026,
+   "month": 2,
+   "date": "10 Feb 2026 (attack); chats flagged c. Jun 2025",
+   "tool": "ChatGPT",
+   "tool_type": "llm_chatbot",
+   "use_primary": "attack_planning",
+   "uses": [
+    "attack_planning"
+   ],
+   "tier": "operational",
+   "outcome": "attack_completed",
+   "description": "The shooter had described gun-violence scenarios to ChatGPT; OpenAI auto-flagged and banned the account months before the February 2026 attack, which killed eight, but did not alert police.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/1375/",
+    "https://www.motherjones.com/media/2026/12/openai-chatgpt-tumbler-ridge-shooting-chat-logs-unsealed/"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 2,
+   "aiid": 1375,
+   "notes": "Ideology unclear."
+  },
+  {
+   "id": 57,
+   "actor": "Dhafer Mellala (Paris plot)",
+   "actor_type": "lone actor",
+   "ideology": "jihadist_is",
+   "ideology_detail": "Jihadist-inspired",
+   "country": "France",
+   "region": "Europe",
+   "year": 2026,
+   "month": 4,
+   "date": "Late Apr 2026; charged 11 May 2026",
+   "tool": "ChatGPT",
+   "tool_type": "llm_chatbot",
+   "use_primary": "weapons_research",
+   "uses": [
+    "attack_planning",
+    "weapons"
+   ],
+   "tier": "operational",
+   "outcome": "plot_foiled",
+   "description": "French investigators allege a Tunisian national used ChatGPT to research explosive devices while planning an attack in Paris reportedly involving the Louvre and the Jewish community. He denies planning an attack.",
+   "sources": [
+    "https://incidentdatabase.ai/cite/1625/",
+    "https://www.lemonde.fr/societe/article/2026/05/11/un-jeune-homme-arrete-pour-un-projet-d-attaque-djihadiste-visant-le-louvre_6688154_3224.html"
+   ],
+   "confidence": 2,
+   "official": 1,
+   "scope": 1,
+   "aiid": 1625,
+   "notes": "Prosecutorial allegation."
+  },
+  {
+   "id": 58,
+   "actor": "Jama'at Nusrat al-Islam wal-Muslimin (JNIM)",
+   "actor_type": "organization",
+   "ideology": "jihadist_aq",
+   "ideology_detail": "al-Qaeda affiliate (Sahel)",
+   "country": "Mali",
+   "region": "Sub-Saharan Africa",
+   "year": 2026,
+   "month": 4,
+   "date": "c. Apr 2026",
+   "tool": "Unnamed image/video generators",
+   "tool_type": "image_gen",
+   "use_primary": "propaganda",
+   "uses": [
+    "propaganda"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "JNIM used generative AI visuals to accompany propaganda celebrating attacks on Bamako and central Mali; described as limited but notable experimentation.",
+   "sources": [
+    "https://adf-magazine.com/2026/10/generative-ai-alters-the-battlefield-in-mali/"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Timbuktu Institute, 'Algorithms at War' (Sep 2026). Year of April attacks inferred."
+  },
+  {
+   "id": 59,
+   "actor": "Giovanni Pimienta (Venice, FL church plot)",
+   "actor_type": "lone actor",
+   "ideology": "mixed_unclear",
+   "ideology_detail": "Racially motivated per ICCT; mass-shooting glorification",
+   "country": "United States",
+   "region": "North America",
+   "year": 2026,
+   "month": 8,
+   "date": "Aug 2026",
+   "tool": "Grok (claimed); AI-produced video",
+   "tool_type": "llm_chatbot",
+   "use_primary": "manifesto",
+   "uses": [
+    "propaganda",
+    "ideology_manifesto"
+   ],
+   "tier": "content",
+   "outcome": "plot_foiled",
+   "description": "A 19-year-old was arrested over an alleged church mass-shooting and hostage plot; authorities cite an AI-produced video, and he reportedly said his manifesto was written with Grok (unverified).",
+   "sources": [
+    "https://magica.com/news/venice-church-attack-plot-grok-manifesto",
+    "https://icct.nl/publication/tell-me-how-make-bomb-terrorist-use-conversational-ai-evidence-and-prospects"
+   ],
+   "confidence": 1,
+   "official": 0,
+   "scope": 2,
+   "aiid": null,
+   "notes": "Grok attribution unverified. ICCT lists this case as July 2026 and racially motivated; arrest announced 11 Aug 2026."
+  },
+  {
+   "id": 60,
+   "actor": "Montreal minor (school attack plot)",
+   "actor_type": "lone actor",
+   "ideology": "far_right",
+   "ideology_detail": "Reported neo-Nazi ties; targeted Muslims, Haitians, LGBTQ+",
+   "country": "Canada",
+   "region": "North America",
+   "year": 2026,
+   "month": 8,
+   "date": "Aug 2026",
+   "tool": "Unnamed AI tool",
+   "tool_type": "llm_chatbot",
+   "use_primary": "attack_planning",
+   "uses": [
+    "propaganda",
+    "attack_planning"
+   ],
+   "tier": "operational",
+   "outcome": "plot_foiled",
+   "description": "RCMP, acting on an FBI tip, arrested a minor who allegedly used AI to plan a school attack and to produce threatening posts on Telegram.",
+   "sources": [
+    "https://ctvnews.ca/montreal/article/fbi-lead-rcmp-to-arrest-teen-allegedly-planning-school-attack-using-ai",
+    "https://oecd.ai/en/incidents/2026-08-21-bba0"
+   ],
+   "confidence": 2,
+   "official": 1,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Police allegation; ideology (neo-Nazi ties) from press reports, not the RCMP release."
+  }
+ ]
+}
