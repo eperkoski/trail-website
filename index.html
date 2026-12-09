@@ -402,7 +402,7 @@ function vPillars(){
   </div>`;
 }
 function signup(id){
-  return `<section class="signup"><div><h3>TRAIL Insights, four times a year</h3><p>Each issue has a short piece of analysis and notes on the latest data release.</p></div>
+  return `<section class="signup"><div><h3>On the TRAIL</h3><p>Our quarterly newsletter, with the latest TRAIL Insight and notes on each data release.</p></div>
     <form class="sform" data-form="newsletter"><p hidden><label>Leave blank <input name="bot-field"></label></p><input type="email" name="email" id="${id}-email" required placeholder="Email address" aria-label="Email address"><select name="role" id="${id}-role" aria-label="I am a"><option value="">I am a&hellip;</option><option>Researcher</option><option>Policy or government</option><option>Journalist</option><option>Industry or trust and safety</option><option>Student</option><option>Other</option></select><button class="btn" type="submit">Subscribe</button></form></section>`;
 }
 function vOverviewBand(){
@@ -446,8 +446,8 @@ function vOverviewRest(){
   </section>
   <section class="section">
     <div class="teaser">
-      <div><div class="eyebrow">Network</div><h3>Join the TRAIL research network</h3>
-      <p>For scholars, analysts and practitioners who study armed groups and technology. Members share their research and get feedback from others working on the same questions.</p></div>
+      <div><div class="eyebrow">Network</div><h3>Get on the TRAIL</h3>
+      <p>Join our research network for scholars, analysts and practitioners who study armed groups and technology. Members share their research and get feedback from others working on the same questions.</p></div>
       <a class="btn" href="#network">Learn more</a>
     </div>
   </section>
@@ -475,7 +475,7 @@ function briefRow(b){
 function vBriefs(){
   return `<div class="pagehead"><div class="eyebrow">Series</div><h2>TRAIL Insights</h2>
     <p class="sub">Short, evidence-based research and policy pieces on how terrorist, insurgent and other armed groups are adopting AI.</p></div>
-    <section class="section" style="margin-top:36px"><div class="pending" style="margin-top:0"><b style="font-family:Fraunces,serif;font-weight:400;font-size:22px;color:var(--ink)">The first issues are in preparation.</b><br>TRAIL Insights will appear four times a year. <a href="#subscribe" style="border-bottom:1px solid var(--ink)">Subscribe</a> to receive them by email.</div></section>`;
+    <section class="section" style="margin-top:36px"><div class="pending" style="margin-top:0"><b style="font-family:Fraunces,serif;font-weight:400;font-size:22px;color:var(--ink)">The first issues are in preparation.</b><br>TRAIL Insights will appear four times a year. <a href="#subscribe" style="border-bottom:1px solid var(--ink)">Subscribe to On the TRAIL</a> to receive them by email.</div></section>`;
 }
 
 function blockHTML(b){
@@ -748,8 +748,8 @@ function vCyber(){
   ${signup('cy')}`;
 }
 function vNetwork(){
-  return `<div class="pagehead"><div class="eyebrow">Network</div><h2>The TRAIL research network</h2>
-    <p class="sub">A community of scholars, analysts and practitioners who study how terrorist, insurgent and other armed groups adopt new technology, from AI to cyber operations.</p></div>
+  return `<div class="pagehead"><div class="eyebrow">Research network</div><h2>Get on the TRAIL</h2>
+    <p class="sub">Join the TRAIL research network, a community of scholars, analysts and practitioners who study how terrorist, insurgent and other armed groups adopt new technology, from AI to cyber operations.</p></div>
   <section class="section" style="margin-top:40px">
     <div class="section-head"><h2>Why join</h2></div>
     <div class="roles">
@@ -836,8 +836,8 @@ function methodCyber(){
   </section>`;
 }
 function vSubscribe(){
-  return `<div class="pagehead"><div class="eyebrow">Newsletter</div><h2>TRAIL Insights, quarterly</h2>
-    <p class="sub">One email each quarter with the latest TRAIL Insight and notes on what changed in the data. Nothing else.</p></div>
+  return `<div class="pagehead"><div class="eyebrow">Newsletter</div><h2>On the TRAIL</h2>
+    <p class="sub">The TRAIL newsletter. One email each quarter with the latest TRAIL Insight and notes on what changed in the data, and nothing else.</p></div>
   <div style="margin-top:36px">${signup('sub')}</div>
   <section class="section">
     <div class="section-head"><h2>Each issue includes</h2></div>
@@ -918,7 +918,7 @@ view.addEventListener('submit', e => {
   const btn = f.querySelector('button[type=submit]'); if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
   fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:data.toString()})
     .then(r => { if (!r.ok) throw new Error(r.status); return r; })
-    .then(() => { const d = document.createElement('div'); d.className = 'done'; d.textContent = {join:'Thank you. We will be in touch when applications open.', network:'Thank you. We will be in touch soon.'}[f.dataset.form] || 'Thank you. You are now subscribed to TRAIL Insights.'; f.replaceWith(d); })
+    .then(() => { const d = document.createElement('div'); d.className = 'done'; d.textContent = {join:'Thank you. We will be in touch when applications open.', network:'Thank you. We will be in touch soon.'}[f.dataset.form] || 'Thank you. You are now subscribed to On the TRAIL.'; f.replaceWith(d); })
     .catch(() => { if (btn) { btn.disabled = false; btn.textContent = 'Try again'; } toast('That did not send. Please email evan.perkoski@uconn.edu instead.'); });
 });
 view.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('tr.r,tr.cr,[data-go]')) { e.preventDefault(); e.target.click(); } });
