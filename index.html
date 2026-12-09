@@ -729,19 +729,18 @@ function vCyber(){
     <p class="sub">A separate TRAIL dataset on cyber operations that terrorist, insurgent and other armed groups have carried out, claimed or been credibly linked to, along with their efforts to build cyber units. It will share actor identifiers with the AI data, so the two can be linked. The first release is planned for 2027.</p></div>
   <section class="section" style="margin-top:40px">
     <div class="section-head"><h2>Claims are coded separately from evidence</h2></div>
-    <div class="roles four">
-      <div class="role"><b>Confirmed</b><p>A government, court, security firm or the victim confirms the operation and who carried it out.</p></div>
-      <div class="role"><b>Claimed</b><p>The group, or a persona speaking for it, claims the operation, and no one independently confirms it.</p></div>
-      <div class="role"><b>Attributed</b><p>Others attribute the operation to the group, which has not claimed it.</p></div>
-      <div class="role"><b>Disputed</b><p>Credible sources show the claim to be false, exaggerated or recycled.</p></div>
+    <div class="roles">
+      <div class="role"><b>Confirmed</b><p>A source independent of the group, such as a government, a court, a security firm or the victim, confirms the operation.</p></div>
+      <div class="role"><b>Attributed</b><p>A third party attributes the operation to the group, which has not claimed it.</p></div>
+      <div class="role"><b>Claimed</b><p>The operation is known only from the group's own claim, or that of a persona speaking for it.</p></div>
     </div>
-    <p class="note">Every case will carry one of these labels, so users can count only confirmed operations or include claims as well.</p>
+    <p class="note">Every case carries one of these labels, so users can count only confirmed operations or include claims as well. A group's claim is never treated as confirmation of itself.</p>
   </section>
   <section class="section">
     <div class="section-head"><h2>What the dataset will record</h2></div>
     <div class="approach">
       <div><p>Operations ranging from denial-of-service attacks and website defacements to hack-and-leak campaigns, intrusions, destructive attacks and attacks on infrastructure, as well as the cyber units and training that groups build.</p><p>Each case records its targets, its documented effects and the persona it was carried out under.</p></div>
-      <div><p>Personas that official sources show to be fronts for a state are left out, and those only suspected of it are marked. Hacktivists with no tie to an armed group are not included.</p><p>Cases that involve AI will be linked to the <a href="#tracker" style="border-bottom:1px solid var(--ink)">AI data</a>.</p></div>
+      <div><p>Operations led or carried out by a state, including those run jointly with an armed group, are left out, as are personas run by states and de facto state bodies. Hacktivists with no tie to an armed group are not included.</p><p>Cases that involve AI will be linked to the <a href="#tracker" style="border-bottom:1px solid var(--ink)">AI data</a>.</p></div>
     </div>
   </section>
   ${methodCyber()}
@@ -819,6 +818,8 @@ function methodCyber(){
     <p class="lede">The cyber search protocol is a working draft and will be finalized with the first release. It is set out here so that others can see how the data are being built.</p>
     <h3>AI-assisted searching and student validation</h3>
     <p>As with the AI data, TRAIL combines AI-assisted searching with trained student coders. An AI-assisted web search tool runs fixed query templates and drafts candidate events with their sources. Each candidate is a lead, not a finding: a trained student coder will check every one against its original sources and the codebook before it enters the data. That student validation has not yet happened for any cyber event, which is one reason no events are published yet.</p>
+    <h3>What counts as a case</h3>
+    <p>A case is a cyber operation that a terrorist, insurgent or other violent nonstate armed group carried out, claimed or was credibly linked to. That covers unauthorized access to systems, accounts or devices; data theft and leaks; espionage malware; ransomware; wiper and other destructive attacks; attacks on industrial systems; denial of service; and defacement. Only real actions count. Statements of intent, threats, plans, recruitment appeals and claims of capability are not cases. Phishing and other social engineering count only when a source documents the break-in that followed, and the case is coded by that break-in. Interception of communications counts only when a source says it was done by hacking. Operations led or carried out by a state, including jointly with an armed group, are excluded, as are personas run by states and de facto state bodies.</p>
     <h3>Which actors are searched</h3>
     <p>Searches run actor by actor. The list has three parts: groups named in six regional lists (Yemen, Lebanon, Palestinian groups, Iraq and Syria, Islamic State and al-Qaeda affiliates, and other regions); every organized nonstate actor in the Uppsala Conflict Data Program's data active from 2021 to 2025, other than communal identity groups; and actors those sources do not list, such as accelerationist networks, 764 and the violent Com. Each actor is searched under its English name, its own-language name and any persona, cyber unit or security-industry label already recorded for it. Which actors finally qualify for the dataset is still being decided.</p>
     <h3>Query templates and terms</h3>
@@ -829,7 +830,7 @@ function methodCyber(){
     <h3>Dates and logging</h3>
     <p>Events are dated by when the activity happened, or by the report date when that is all that is known, and the data flag which. The start year of the dataset is still to be decided; current searching covers December 2021 to November 2026. Every query is logged with its date, engine, stream, language, template, exact string, results returned and relevant hits, and every page read is logged as well. Searches before 9 December 2026 were logged in narrative form and will be rerun under these templates.</p>
     <h3>Screening</h3>
-    <p>A group's claim about its own operation can support a label of "claimed", but never confirms itself. Confirmed and attributed events need a source other than the claimant. Leads are screened out when the activity is not a cyber operation, when there is no operation at all (propaganda or rhetoric only), when the actor is out of scope (a state unit, a sympathizer with no tie to an armed group, or a group that was the victim), when the event falls outside the window, when it duplicates an existing event, or when the source cannot be read. Each exclusion is logged with its reason.</p>
+    <p>A group's claim about its own operation can support a label of "claimed", but never confirms itself. Confirmed and attributed cases need a source other than the claimant. Leads are screened out when the activity is not a cyber operation, when there is no operation at all (propaganda, rhetoric, intent or claimed capability), when phishing led to no documented compromise, when a state led the operation, when the actor is out of scope (a state unit, a sympathizer with no tie to an armed group, or a group that was the victim), when the event falls outside the window, when it duplicates an existing event, or when the source cannot be read. Each exclusion is logged with its reason.</p>
     <h3>Recall test</h3>
     <p>Before each release, a coder who did not build the queries will rerun them for 20 known events held out from the data and record how many appear on the first page of results. Missed events are used to add aliases or terms, and each change is logged.</p>
     </div>
