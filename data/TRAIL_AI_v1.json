@@ -2,7 +2,7 @@
  "dataset": "TRAIL AI Data",
  "version": "1.0",
  "cases_through": "November 2026",
- "n": 76,
+ "n": 85,
  "incidents": [
   {
    "id": 1,
@@ -2472,6 +2472,294 @@
    "notes": "Ministry of the Interior statement (20 Nov 2026). The statement does not say which AI tools were used or whether the three acted together.",
    "parent_key": "OTHER",
    "org_linked": 0
+  },
+  {
+   "id": 77,
+   "actor": "Rinaldo Nazzaro, founder of The Base (ChatGPT queries on infrastructure)",
+   "actor_type": "organization",
+   "ideology": "accelerationist",
+   "ideology_detail": "Neo-Nazi accelerationist group The Base (designated terrorist entity in Canada)",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2023,
+   "month": 3,
+   "date": "Before 24 Mar 2023 (NYPD bulletin date)",
+   "tool": "ChatGPT",
+   "tool_type": "llm_chatbot",
+   "use_primary": "attack_planning",
+   "uses": [
+    "propaganda",
+    "attack_planning"
+   ],
+   "tier": "operational",
+   "outcome": "ongoing_campaign",
+   "description": "The group's founder asked ChatGPT which US infrastructure was most vulnerable to physical attack and shared screenshots of the answers with followers. Recorded in an NYPD intelligence bulletin that credits SITE Intelligence Group's monitoring.",
+   "sources": [
+    "https://dailydot.com/neo-nazi-chatgpt-power-grid-attack"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "NYPD intelligence bulletin (Mar 2023), relaying SITE Intelligence Group monitoring. Date of the conversation not given.",
+   "parent_key": "ACCEL",
+   "org_linked": 1
+  },
+  {
+   "id": 78,
+   "actor": "Rinaldo Nazzaro, founder of The Base (instructs followers to use uncensored AI)",
+   "actor_type": "organization",
+   "ideology": "accelerationist",
+   "ideology_detail": "Neo-Nazi accelerationist group The Base",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2024,
+   "month": 1,
+   "date": "Jan 2024",
+   "tool": "Uncensored LLM (unnamed)",
+   "tool_type": "llm_chatbot",
+   "use_primary": "training",
+   "uses": [
+    "opsec_evasion",
+    "training"
+   ],
+   "tier": "content",
+   "outcome": "guidance_published",
+   "description": "The founder of The Base told followers on Gab and Telegram to use an uncensored language model when they needed information that mainstream chatbots refuse. Reporters saw the posts but no evidence of what followers generated.",
+   "sources": [
+    "https://www.404media.co/founder-of-new-nazi-group-the-base-instructs-followers-to-use-uncensored-ai/"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Reporters saw the posts but not what followers generated.",
+   "parent_key": "ACCEL",
+   "org_linked": 1
+  },
+  {
+   "id": 79,
+   "actor": "Hezbollah (claimed AI-assisted drone attacks)",
+   "actor_type": "organization",
+   "ideology": "shia_militant",
+   "ideology_detail": "Lebanese Hezbollah",
+   "country": "Lebanon",
+   "region": "MENA",
+   "year": 2024,
+   "month": 6,
+   "date": "Reported 15 Jun 2024",
+   "tool": "Unspecified AI for drone flight (claimed)",
+   "tool_type": "autonomy",
+   "use_primary": "drones_autonomy",
+   "uses": [
+    "drones_autonomy"
+   ],
+   "tier": "capability",
+   "outcome": "operational_use",
+   "description": "Iran's state news agency, citing unnamed Israeli media, said Hezbollah used AI to help its drones evade Israeli air defences during cross-border attacks. No technical evidence was given.",
+   "sources": [
+    "https://www.globalsecurity.org/military/library/news/2024/06/mil-240615-irna03.htm",
+    "https://memri.org/cjlab/lebanese-hizbullah-reportedly-uses-artificial-intelligence-ai-drone-attack-against-israel"
+   ],
+   "confidence": 1,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Claim made by Iranian state media citing unnamed Israeli reports; no technical evidence. Treated like case 55.",
+   "parent_key": "HEZBOLLAH",
+   "org_linked": 1
+  },
+  {
+   "id": 80,
+   "actor": "Pro-Islamic State RocketChat user (\"Uncensored AI\" query on attacking Trump Tower)",
+   "actor_type": "supporter network",
+   "ideology": "jihadist_is",
+   "ideology_detail": "Pro-IS chatroom user",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2026,
+   "month": 1,
+   "date": "Reported 20 Jan 2026",
+   "tool": "\"Uncensored AI\" platform",
+   "tool_type": "llm_chatbot",
+   "use_primary": "attack_planning",
+   "uses": [
+    "attack_planning",
+    "weapons"
+   ],
+   "tier": "operational",
+   "outcome": "experimentation",
+   "description": "A user in a pro-IS chatroom posted what he said was an exchange with an uncensored chatbot about the explosives needed to destroy Trump Tower and claimed the paid version gave instructions. Researchers could not reproduce this with the free version.",
+   "sources": [
+    "https://www.counterextremism.com/press/extremist-content-online-pro-isis-rocketchat-user-posts-alleged-ai-conversation-regarding"
+   ],
+   "confidence": 1,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "The AI exchange is the user's own claim; researchers could not reproduce it.",
+   "parent_key": "IS",
+   "org_linked": 0
+  },
+  {
+   "id": 81,
+   "actor": "Far-right X users (AI image of the Christchurch attacker)",
+   "actor_type": "supporter network",
+   "ideology": "far_right",
+   "ideology_detail": "White supremacist glorification of the Christchurch attacker",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2023,
+   "month": 11,
+   "date": "Found 6 Nov 2023",
+   "tool": "Unidentified image generator",
+   "tool_type": "image_gen",
+   "use_primary": "propaganda",
+   "uses": [
+    "propaganda",
+    "deepfake"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "Among Christchurch attack material found on X, researchers identified an AI-generated image of the attacker that encouraged violence against Muslims.",
+   "sources": [
+    "https://www.counterextremism.com/press/extremist-content-online-christchurch-attack-footage-including-ai-generated-content"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Creator not identified. Single image.",
+   "parent_key": "OTHER",
+   "org_linked": 0
+  },
+  {
+   "id": 82,
+   "actor": "Neo-Nazi content creator (AI-voiced audiobook of Siege)",
+   "actor_type": "lone actor",
+   "ideology": "accelerationist",
+   "ideology_detail": "Neo-Nazi influencer distributing James Mason's Siege",
+   "country": "Online",
+   "region": "Global/online",
+   "year": 2025,
+   "month": 11,
+   "date": "Announced 18 Nov 2025",
+   "tool": "Custom voice model of James Mason (tool unnamed)",
+   "tool_type": "voice_audio",
+   "use_primary": "propaganda",
+   "uses": [
+    "propaganda",
+    "recruitment",
+    "deepfake"
+   ],
+   "tier": "content",
+   "outcome": "propaganda_released",
+   "description": "A neo-Nazi creator announced an audiobook of Siege read in a cloned voice of its author and sold it online. Siege is core reading for accelerationist groups that endorse terrorism; the creator had released similar AI content before.",
+   "sources": [
+    "https://www.counterextremism.com/press/extremist-content-online-pro-isis-explosives-guide-released-siege-audiobook-featuring-ai",
+    "https://www.counterextremism.com/news/guardian-extremists-are-using-ai-voice-cloning-supercharge-propaganda-experts-say-its-helping"
+   ],
+   "confidence": 2,
+   "official": 0,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Distinct from case 32 (AI Hitler speeches on TikTok).",
+   "parent_key": "ACCEL",
+   "org_linked": 0
+  },
+  {
+   "id": 83,
+   "actor": "Swedish Defence University student (pipe bombs; ChatGPT weapons queries)",
+   "actor_type": "lone actor",
+   "ideology": "far_right",
+   "ideology_detail": "Nazi material and symbols found; defendant denied racist views; court found no concrete attack plan",
+   "country": "Sweden",
+   "region": "Europe",
+   "year": 2026,
+   "month": 0,
+   "date": "Verdict reported 24 Aug 2026",
+   "tool": "ChatGPT",
+   "tool_type": "llm_chatbot",
+   "use_primary": "weapons_research",
+   "uses": [
+    "weapons"
+   ],
+   "tier": "operational",
+   "outcome": "convicted",
+   "description": "A student who built three pipe bombs and smuggled weapon parts had asked ChatGPT about firearms licensing and semi-automatic rifles, according to the verdict. Police found Nazi material on his devices. Sentenced to five years for preparing general-dangerous destruction and weapons offences.",
+   "sources": [
+    "https://www.tv4.se/artikel/5qaIlSbioulI9BXCjeVwQU/student-planerade-valdsdad-med-hjalp-av-chatgpt"
+   ],
+   "confidence": 3,
+   "official": 1,
+   "scope": 2,
+   "aiid": null,
+   "notes": "Borderline: ideology rests on material found on his devices, which he disputed, and there was no terrorism charge.",
+   "parent_key": "OTHER",
+   "org_linked": 0
+  },
+  {
+   "id": 84,
+   "actor": "17-year-old Syrian national (Vienna; group travel to join IS)",
+   "actor_type": "small cell",
+   "ideology": "jihadist_is",
+   "ideology_detail": "Islamic State supporters attempting to travel to Syria",
+   "country": "Austria",
+   "region": "Europe",
+   "year": 2025,
+   "month": 5,
+   "date": "Before 27 May 2025 travel attempt; verdicts 9 Apr 2026",
+   "tool": "ChatGPT",
+   "tool_type": "llm_chatbot",
+   "use_primary": "ideological_justification",
+   "uses": [
+    "ideology_manifesto"
+   ],
+   "tier": "content",
+   "outcome": "convicted",
+   "description": "One of four teenagers stopped while travelling to join IS tried to have ChatGPT draft an oath of allegiance to the group, which it refused. All four were convicted in Vienna.",
+   "sources": [
+    "https://www.vol.at/terror-trial-against-youths-in-vienna/10100249"
+   ],
+   "confidence": 3,
+   "official": 1,
+   "scope": 1,
+   "aiid": null,
+   "notes": "The chatbot refused the request. Compare case 34.",
+   "parent_key": "IS",
+   "org_linked": 0
+  },
+  {
+   "id": 85,
+   "actor": "14-year-old Jaffa resident (IS/Hamas-linked filming and explosives attempts)",
+   "actor_type": "lone actor",
+   "ideology": "jihadist_unspecified",
+   "ideology_detail": "IS and Hamas contacts",
+   "country": "Israel",
+   "region": "MENA",
+   "year": 2025,
+   "month": 10,
+   "date": "Arrested 17 Oct 2025; announced 31 Oct 2025",
+   "tool": "ChatGPT",
+   "tool_type": "llm_chatbot",
+   "use_primary": "weapons_research",
+   "uses": [
+    "attack_planning",
+    "weapons"
+   ],
+   "tier": "operational",
+   "outcome": "arrested",
+   "description": "Israeli police said a 14-year-old who filmed sensitive sites for IS and Hamas contacts spent hours asking ChatGPT how to make explosive devices and about mass-casualty damage. Prosecutors said they would file an indictment.",
+   "sources": [
+    "https://www.jpost.com/israel-news/article-872306"
+   ],
+   "confidence": 3,
+   "official": 1,
+   "scope": 1,
+   "aiid": null,
+   "notes": "Police statement. An indictment had been announced but not yet filed when reported.",
+   "parent_key": "OTHER",
+   "org_linked": 1
   }
  ]
 }
