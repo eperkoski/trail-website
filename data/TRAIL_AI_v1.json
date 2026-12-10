@@ -36,7 +36,8 @@
    "aiid": 569,
    "notes": "Court record.",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 2,
@@ -68,7 +69,8 @@
    "aiid": null,
    "notes": "Single secondary source (GNET).",
    "parent_key": "IS",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 3,
@@ -101,7 +103,8 @@
    "aiid": 524,
    "notes": "Borderline: violent hoaxes with no reported ideology.",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 4,
@@ -133,7 +136,8 @@
    "aiid": 1088,
    "notes": "Attribution by researchers; not confirmed.",
    "parent_key": "OTHER",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 5,
@@ -164,7 +168,8 @@
    "aiid": null,
    "notes": null,
    "parent_key": "AQ",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 6,
@@ -195,7 +200,8 @@
    "aiid": null,
    "notes": null,
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 7,
@@ -227,7 +233,8 @@
    "aiid": null,
    "notes": "Tech Against Terrorism Nov 2023 briefing; TAT says it does not prove widespread IS exploitation.",
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 8,
@@ -259,7 +266,8 @@
    "aiid": null,
    "notes": null,
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 9,
@@ -292,7 +300,8 @@
    "aiid": null,
    "notes": null,
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 10,
@@ -323,7 +332,8 @@
    "aiid": null,
    "notes": null,
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 11,
@@ -356,7 +366,8 @@
    "aiid": null,
    "notes": "Single partisan-press analysis; attribution to Hamas (vs. supporters) not demonstrated.",
    "parent_key": "HAMAS",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 12,
@@ -387,7 +398,8 @@
    "aiid": null,
    "notes": "TAT assessment 'likely' AI-generated.",
    "parent_key": "HAMAS",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 13,
@@ -419,7 +431,8 @@
    "aiid": null,
    "notes": "Producer of the AI content not identified; attribution to Hamas-aligned accounts is the analyst's inference.",
    "parent_key": "HAMAS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 14,
@@ -452,7 +465,8 @@
    "aiid": null,
    "notes": null,
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 15,
@@ -489,7 +503,8 @@
    "aiid": null,
    "notes": "Cambridge research by Antonia Juelich, reported by NYT (Jul 10, 2026). Defector testimony, not independently verified.",
    "parent_key": "IS",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 1
   },
   {
    "id": 16,
@@ -520,7 +535,8 @@
    "aiid": null,
    "notes": "Based on Cambridge interviews (A. Juelich); self-reported by defectors.",
    "parent_key": "IS",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 17,
@@ -553,7 +569,8 @@
    "aiid": null,
    "notes": "Tracked by Daniel Siegel.",
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 18,
@@ -586,7 +603,8 @@
    "aiid": null,
    "notes": "Identified by Daniel Siegel (later Graphika); actor (IS vs supporters) unclear.",
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 19,
@@ -617,7 +635,8 @@
    "aiid": null,
    "notes": "Court testimony.",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 1
   },
   {
    "id": 20,
@@ -650,7 +669,8 @@
    "aiid": 963,
    "notes": "Aggregate company disclosure to Australia's eSafety Commissioner; not an incident.",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 21,
@@ -681,7 +701,8 @@
    "aiid": null,
    "notes": "Single secondary source. May describe the same guide as case 24.",
    "parent_key": "AQ",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 22,
@@ -715,7 +736,8 @@
    "aiid": null,
    "notes": "Platform, not a violent group; borderline scope.",
    "parent_key": "OTHER",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 23,
@@ -746,7 +768,8 @@
    "aiid": null,
    "notes": null,
    "parent_key": "ACCEL",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 24,
@@ -778,7 +801,8 @@
    "aiid": null,
    "notes": null,
    "parent_key": "ACCEL",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 1
   },
   {
    "id": 25,
@@ -811,7 +835,8 @@
    "aiid": null,
    "notes": null,
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 26,
@@ -844,7 +869,8 @@
    "aiid": null,
    "notes": "Reported by SITE Intelligence Group.",
    "parent_key": "AQ",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 27,
@@ -879,7 +905,8 @@
    "aiid": 690,
    "notes": "Reported by SITE Intelligence Group (Rita Katz), May 2024.",
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 28,
@@ -912,7 +939,8 @@
    "aiid": null,
    "notes": "Documented by SITE Intelligence Group; traced by RUSI's Federico Borgonovo.",
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 29,
@@ -945,7 +973,8 @@
    "aiid": 1089,
    "notes": "Mixed state/non-state; specific deployers not identified. Borderline scope.",
    "parent_key": "OTHER",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 30,
@@ -977,7 +1006,8 @@
    "aiid": null,
    "notes": null,
    "parent_key": "IS",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 31,
@@ -1009,7 +1039,8 @@
    "aiid": null,
    "notes": null,
    "parent_key": "IS",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 32,
@@ -1041,7 +1072,8 @@
    "aiid": 810,
    "notes": "ISD, 'NazTok' (2024).",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 33,
@@ -1074,7 +1106,8 @@
    "aiid": 1737,
    "notes": "Guardia Civil statement; pretrial detention 4 Jul 2024; apps not identified.",
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 34,
@@ -1107,7 +1140,8 @@
    "aiid": 1738,
    "notes": "ISD statement; AI use described in Singapore Terrorism Threat Assessment 2025.",
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 35,
@@ -1140,7 +1174,8 @@
    "aiid": null,
    "notes": "Guardian reporting cited by GNET.",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 36,
@@ -1172,7 +1207,8 @@
    "aiid": 1624,
    "notes": "From Juelich, CASP report 'God has helped us, and so will AI' (2026) and NYT (Jul 2026); date inferred by AIID editors; defector testimony.",
    "parent_key": "IS",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 1
   },
   {
    "id": 37,
@@ -1204,7 +1240,8 @@
    "aiid": 886,
    "notes": "Las Vegas police released the ChatGPT logs; motive contested.",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 1
   },
   {
    "id": 38,
@@ -1237,7 +1274,8 @@
    "aiid": null,
    "notes": "SITE Intelligence Group via AP (Dec 2025); no date or specific item given.",
    "parent_key": "IS",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 39,
@@ -1268,7 +1306,8 @@
    "aiid": null,
    "notes": "Overlaps with AQ IMCC workshop row; kept separate because IS is also named.",
    "parent_key": "OTHER",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 40,
@@ -1303,7 +1342,8 @@
    "aiid": 725,
    "notes": "Academic study (UNAM) and press; few incident-level details.",
    "parent_key": "OTHER",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 41,
@@ -1336,7 +1376,8 @@
    "aiid": null,
    "notes": "UN Monitoring Team report S/2025/482, para. 106. Member-state reporting without public evidence.",
    "parent_key": "IS",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 42,
@@ -1369,7 +1410,8 @@
    "aiid": null,
    "notes": "Single analyst source; the later presenter clip may not be synthetic.",
    "parent_key": "OTHER",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 43,
@@ -1401,7 +1443,8 @@
    "aiid": null,
    "notes": "UN Monitoring Team report S/2025/482, Annex I, para. 6. Member-state reporting without public evidence.",
    "parent_key": "AQ",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 44,
@@ -1433,7 +1476,8 @@
    "aiid": null,
    "notes": "FBI confirmed he used the glasses to record video on 31 Oct 2024; no source shows he used AI features, so this is borderline. Glasses used for recording; AI features not shown to be used.",
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 1
   },
   {
    "id": 45,
@@ -1466,7 +1510,8 @@
    "aiid": null,
    "notes": "Prosecution and sentencing record. The AI bot was operated by the recruiters, not the defendant.",
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 46,
@@ -1498,7 +1543,8 @@
    "aiid": 1490,
    "notes": null,
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 1
   },
   {
    "id": 47,
@@ -1530,7 +1576,8 @@
    "aiid": 1736,
    "notes": "Government statement.",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 1
   },
   {
    "id": 48,
@@ -1562,7 +1609,8 @@
    "aiid": 1739,
    "notes": "Court reporting (ORF, Krone); sentenced to two years.",
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 1
   },
   {
    "id": 49,
@@ -1593,7 +1641,8 @@
    "aiid": 1487,
    "notes": "Civil allegation; ideology unclear.",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 1
   },
   {
    "id": 50,
@@ -1626,7 +1675,8 @@
    "aiid": 1489,
    "notes": "Court reporting.",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 1
   },
   {
    "id": 51,
@@ -1658,7 +1708,8 @@
    "aiid": 1104,
    "notes": "DOJ complaint.",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 1
   },
   {
    "id": 52,
@@ -1691,7 +1742,8 @@
    "aiid": null,
    "notes": "May overlap case 55, which covers a later issue of the same magazine.",
    "parent_key": "IS",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 53,
@@ -1723,7 +1775,8 @@
    "aiid": null,
    "notes": "Verdict record.",
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 1
   },
   {
    "id": 54,
@@ -1757,7 +1810,8 @@
    "aiid": 1742,
    "notes": null,
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 1
   },
   {
    "id": 55,
@@ -1788,7 +1842,8 @@
    "aiid": null,
    "notes": "AI classification is the monitor's own inference.",
    "parent_key": "OTHER",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 1
   },
   {
    "id": 56,
@@ -1820,7 +1875,8 @@
    "aiid": null,
    "notes": "AI element from ICCT dataset only; verify against complaint. Charging documents reported in press do not describe AI use.",
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 57,
@@ -1853,7 +1909,8 @@
    "aiid": 1743,
    "notes": "NIA chargesheet allegation (May 2026).",
    "parent_key": "AQ",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 1
   },
   {
    "id": 58,
@@ -1885,7 +1942,8 @@
    "aiid": null,
    "notes": "AP reporting.",
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 59,
@@ -1918,7 +1976,8 @@
    "aiid": null,
    "notes": "AI use rests on an unnamed investigating official quoted in the press. The investigation is ongoing and no one has been convicted.",
    "parent_key": "IS",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 1
   },
   {
    "id": 60,
@@ -1952,7 +2011,8 @@
    "aiid": null,
    "notes": "Timbuktu Institute (Sep 2026).",
    "parent_key": "OTHER",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 61,
@@ -1984,7 +2044,8 @@
    "aiid": null,
    "notes": "Tech Against Terrorism infiltration, reported by Al Jazeera (Sep 2026).",
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 1
   },
   {
    "id": 62,
@@ -2018,7 +2079,8 @@
    "aiid": 1687,
    "notes": "AI provider's own threat report (Sep 2026). Houthi official denied; Anthropic did not name the group.",
    "parent_key": "HOUTHI",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 1
   },
   {
    "id": 63,
@@ -2050,7 +2112,8 @@
    "aiid": null,
    "notes": "Research-centre monitoring of a supporter chat server.",
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 64,
@@ -2082,7 +2145,8 @@
    "aiid": null,
    "notes": "Advertisement only; use not shown. Borderline: nihilistic violent network.",
    "parent_key": "COM_NVE",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 65,
@@ -2114,7 +2178,8 @@
    "aiid": null,
    "notes": "CTC Sentinel citing Politico (Feb 23, 2026).",
    "parent_key": "IS",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 66,
@@ -2146,7 +2211,8 @@
    "aiid": 1375,
    "notes": "Ideology unclear.",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 1
   },
   {
    "id": 67,
@@ -2178,7 +2244,8 @@
    "aiid": null,
    "notes": "Some images were made by supporters rather than the group.",
    "parent_key": "OTHER",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 68,
@@ -2211,7 +2278,8 @@
    "aiid": 1625,
    "notes": "Prosecutorial allegation.",
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 1
   },
   {
    "id": 69,
@@ -2242,7 +2310,8 @@
    "aiid": null,
    "notes": "Timbuktu Institute, 'Algorithms at War' (Sep 2026). Year of April attacks inferred.",
    "parent_key": "AQ",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 70,
@@ -2275,7 +2344,8 @@
    "aiid": null,
    "notes": "Borderline: the movement was not violent in this instance.",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 71,
@@ -2306,7 +2376,8 @@
    "aiid": null,
    "notes": "Borderline: no ideology reported. Prosecutors dropped the case.",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 1
   },
   {
    "id": 72,
@@ -2339,7 +2410,8 @@
    "aiid": null,
    "notes": "Grok attribution unverified. ICCT lists this case as July 2026 and racially motivated; arrest announced 11 Aug 2026. Grok use is the suspect's own claim, not confirmed by authorities.",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 73,
@@ -2372,7 +2444,8 @@
    "aiid": null,
    "notes": "Police allegation; ideology (neo-Nazi ties) from press reports, not the RCMP release.",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 1
   },
   {
    "id": 74,
@@ -2406,7 +2479,8 @@
    "aiid": null,
    "notes": "Institute for Strategic Dialogue study. Continues the trend in case 16 but coded separately as a distinct 2026 campaign.",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 75,
@@ -2438,7 +2512,8 @@
    "aiid": null,
    "notes": "Accusation by a rival armed force; no independent forensic confirmation.",
    "parent_key": "HOUTHI",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 76,
@@ -2471,7 +2546,8 @@
    "aiid": null,
    "notes": "Ministry of the Interior statement (20 Nov 2026). The statement does not say which AI tools were used or whether the three acted together.",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 77,
@@ -2503,7 +2579,8 @@
    "aiid": null,
    "notes": "NYPD intelligence bulletin (Mar 2023), relaying SITE Intelligence Group monitoring. Date of the conversation not given.",
    "parent_key": "ACCEL",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 1
   },
   {
    "id": 78,
@@ -2535,7 +2612,8 @@
    "aiid": null,
    "notes": "Reporters saw the posts but not what followers generated.",
    "parent_key": "ACCEL",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 0
   },
   {
    "id": 79,
@@ -2567,7 +2645,8 @@
    "aiid": null,
    "notes": "Claim made by Iranian state media citing unnamed Israeli reports; no technical evidence. Treated like case 55.",
    "parent_key": "HEZBOLLAH",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 1
   },
   {
    "id": 80,
@@ -2599,7 +2678,8 @@
    "aiid": null,
    "notes": "The AI exchange is the user's own claim; researchers could not reproduce it.",
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 1
   },
   {
    "id": 81,
@@ -2631,7 +2711,8 @@
    "aiid": null,
    "notes": "Creator not identified. Single image.",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 82,
@@ -2665,7 +2746,8 @@
    "aiid": null,
    "notes": "Distinct from case 32 (AI Hitler speeches on TikTok).",
    "parent_key": "ACCEL",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 83,
@@ -2696,7 +2778,8 @@
    "aiid": null,
    "notes": "Borderline: ideology rests on material found on his devices, which he disputed, and there was no terrorism charge.",
    "parent_key": "OTHER",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 1
   },
   {
    "id": 84,
@@ -2727,7 +2810,8 @@
    "aiid": null,
    "notes": "The chatbot refused the request. Compare case 34.",
    "parent_key": "IS",
-   "org_linked": 0
+   "org_linked": 0,
+   "violent_use": 0
   },
   {
    "id": 85,
@@ -2759,7 +2843,8 @@
    "aiid": null,
    "notes": "Police statement. An indictment had been announced but not yet filed when reported.",
    "parent_key": "OTHER",
-   "org_linked": 1
+   "org_linked": 1,
+   "violent_use": 1
   }
  ]
 }
