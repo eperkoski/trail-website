@@ -2,7 +2,7 @@
  "dataset": "TRAIL Cyber Data",
  "release": "preliminary, December 2026",
  "coding": "AI-coded; not yet reviewed by student coders",
- "n": 103,
+ "n": 102,
  "cases": [
   {
    "cyber_id": "IRQ-44",
@@ -1795,34 +1795,6 @@
    "confidence": 2,
    "op_types": "intrusion;defacement;data_theft;account_hijack",
    "sources": "https://www.dailysabah.com/politics/war-on-terror/turkish-police-nab-42-pkk-terrorist-hackers-in-ankara-based-ops/amp | https://www.sozcu.com.tr/pkkli-hacker-gruplarina-operasyon-wp6812025 | https://www.dailysabah.com/politics/war-on-terror/pkks-online-guerillas-plead-guilty-to-hacking-turkish-state-websites/amp | https://www.turkiyegazetesi.com.tr/gundem/pkknin-hacker-grubu-itirafci-oldu-dikkat-ceken-anf-detayi-813912 | https://www.dailysabah.com/politics/war-on-terror/turkey-launches-operation-against-pkks-hackers-conducting-cyber-attacks/amp | https://www.turkiyegazetesi.com.tr/gundem/teror-orgutu-pkkkcknin-hackerlarina-yonelik-operasyon-728643"
-  },
-  {
-   "cyber_id": "OTH-09",
-   "group": "Primeiro Comando da Capital (PCC)",
-   "operating_name": "PCC",
-   "region": "Latin America",
-   "country": "Brazil",
-   "record_type": "General claim",
-   "start_date": "2026-05-28",
-   "end_date": "",
-   "date_precision": "Report date",
-   "year": 2026,
-   "armed_group_link": "own_unit",
-   "basis_for_tie": "The head of the Instituto Nacional de Combate ao Cibercrime, citing a study commissioned by the federal government, attributes the activity to the faction",
-   "campaign_id": "",
-   "target": "Banks, fintechs and their customers (unspecified)",
-   "description": "Claim that the PCC now earns about 40% of its revenue from digital crime, and that the PCC and Comando Vermelho share malware suppliers, laundering structures and attack infrastructure. No specific incident is named.",
-   "op_type_text": "Cyber-enabled fraud; malware (capability claim)",
-   "op_primary": "unspecified",
-   "claim_status": "Alleged",
-   "evidence_status": "attributed",
-   "ai_involved": 0,
-   "ai_note": "",
-   "state_link": "none",
-   "state_link_note": "",
-   "confidence": 1,
-   "op_types": "unspecified",
-   "sources": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/fraudes/crimes-digitais-40-receita-pcc-cibercrime-bancos/ | https://acleddata.com/methodology/acleds-methodology-brazil"
   },
   {
    "cyber_id": "PAL-13",
