@@ -329,7 +329,6 @@ body{background:var(--bg)}
     <a href="#tracker" data-r="tracker">AI data</a>
     <a href="#cyber" data-r="cyber">Cyber</a>
     <a href="#briefs" data-r="briefs">Insights</a>
-    <a href="#projects" data-r="projects">Research</a>
     <a href="#network" data-r="network">Network</a>
     <a href="#students" data-r="students">Students</a>
     <a href="#method" data-r="method">About</a>
@@ -471,10 +470,7 @@ function vOverviewRest(){
       <a class="btn" href="#students">Find out more</a>
     </div>
   </section>
-  <section class="section">
-    <div class="section-head"><h2>Research</h2><a href="#projects">All research &rarr;</a></div>
-    <div class="pub-list" style="margin-top:0">${PROJ.related.map(projRow).join('')}</div>
-  </section>`;
+`;
 }
 
 function briefRow(b){
@@ -711,6 +707,13 @@ function vStudents(){
   return `<div class="pagehead"><div class="eyebrow">Students</div><h2>Student coders</h2>
     <p class="sub">TRAIL's data are built by trained undergraduate coders. Coders look for new cases in the news, court records and research reports, code each case using the TRAIL codebook, and check one another's work before anything is released.</p></div>
   <section class="section" style="margin-top:40px">
+    <div class="teaser">
+      <div><div class="eyebrow">TRAIL Maintenance</div><h3>Already a coder? Head to Base Camp</h3>
+      <p>Search instructions, file naming, the search log and uploads for current coders. You will need the coder password from the lab director.</p></div>
+      <a class="btn" href="/basecamp/">Go to Base Camp</a>
+    </div>
+  </section>
+  <section class="section">
     <div class="section-head"><h2>What coders do</h2></div>
     <div class="approach">
       <div><p>Each coder is assigned a beat, such as a region, a language or a set of sources, and searches it every week for new reports of armed groups or extremists using AI. When a search turns up a possible case, the coder checks it against the inclusion rules, finds the original source and codes the case.</p>
