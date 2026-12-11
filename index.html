@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="TRAIL, the Terrorism, Rebellion and AI Lab, keeps an open record of how terrorist, insurgent and other armed groups use artificial intelligence and cyber tools.">
+<meta name="description" content="TRAIL, the Terrorism, Rebellion, and AI Lab, keeps an open record of how terrorist, insurgent, and other armed groups use artificial intelligence and cyber tools.">
 <title>TRAIL Lab</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2315140f'/%3E%3Crect x='18' y='33' width='13' height='22' fill='%23c8471a'/%3E%3Crect x='31' y='8' width='13' height='22' fill='%23c8471a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -342,7 +342,7 @@ footer.site .funded{flex-basis:100%;order:9}
   </nav>
 </div></header>
 <main id="view" class="container" aria-live="polite"><p style="padding:60px 0;color:#6b6759">Loading&hellip;</p></main>
-<div class="container"><footer class="site"><span>&copy; 2026 TRAIL &middot; Terrorism, Rebellion and AI Lab &middot; University of Connecticut</span><span>Director: Evan Perkoski &middot; evan.perkoski@uconn.edu</span><span><a href="#network">Join the network</a> &middot; <a href="#subscribe">Subscribe</a></span><span class="funded"><a href="#support">Supported by the Eric and Wendy Schmidt Fund for Strategic Innovation</a></span></footer></div>
+<div class="container"><footer class="site"><span>&copy; 2026 TRAIL &middot; Terrorism, Rebellion, and AI Lab &middot; University of Connecticut</span><span>Director: Evan Perkoski &middot; evan.perkoski@uconn.edu</span><span><a href="#network">Join the network</a> &middot; <a href="#subscribe">Subscribe</a></span><span class="funded"><a href="#support">Supported by the Eric and Wendy Schmidt Fund for Strategic Innovation</a></span></footer></div>
 <div class="toast" id="toast" role="status"></div>
 <form name="newsletter" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input type="email" name="email"><input name="role"></form>
 <form name="join" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="name"><input type="email" name="email"><input name="year"><input name="languages"><textarea name="message"></textarea></form>
@@ -365,9 +365,9 @@ const FAM = [
   ['is','Islamic State',r=>['jihadist_is','jihadist_mixed'].includes(r.ideology)],
   ['aq','Al-Qaeda and affiliates',r=>['jihadist_aq','jihadist_mixed'].includes(r.ideology)],
   ['fr','Far right and accelerationist',r=>['far_right','accelerationist'].includes(r.ideology)],
-  ['oth','Other jihadist, Islamist and Shia militant',r=>['islamist_nationalist','islamist_other','shia_militant','jihadist_other','jihadist_unspecified'].includes(r.ideology)],
+  ['oth','Other jihadist, Islamist, and Shia militant',r=>['islamist_nationalist','islamist_other','shia_militant','jihadist_other','jihadist_unspecified'].includes(r.ideology)],
   ['arm','Separatist and other armed groups',r=>['separatist','other_armed_faction'].includes(r.ideology)],
-  ['mix','Mixed, unclear or other',r=>['mixed_unclear','other_ideology','other_grievance','religious_extremist_unspecified','nihilistic_violent','antigovernment'].includes(r.ideology)],
+  ['mix','Mixed, unclear, or other',r=>['mixed_unclear','other_ideology','other_grievance','religious_extremist_unspecified','nihilistic_violent','antigovernment'].includes(r.ideology)],
   ['crim','Criminal (borderline)',r=>r.ideology==='criminal']
 ];
 const IDEO = {jihadist_is:'Islamic State',jihadist_aq:'Al-Qaeda',jihadist_mixed:'IS and al-Qaeda',islamist_nationalist:'Islamist nationalist',islamist_other:'Islamist',shia_militant:'Shia militant',separatist:'Separatist',other_armed_faction:'Armed faction',far_right:'Far right',accelerationist:'Accelerationist',religious_extremist_unspecified:'Religious extremist',other_grievance:'Other grievance',other_ideology:'Other',criminal:'Criminal',mixed_unclear:'Mixed or unclear',jihadist_other:'Other jihadist',jihadist_unspecified:'Jihadist',nihilistic_violent:'Nihilistic violent extremist',antigovernment:'Antigovernment'};
@@ -402,9 +402,9 @@ function briefCard(b){
 function vOverview(){
   return `
   <section class="home-hero">
-    <h1>How terrorist, insurgent and other armed groups use <span>artificial intelligence</span> and cyber tools.</h1>
+    <h1>How terrorist, insurgent, and other armed groups use <span>artificial intelligence</span> and cyber tools.</h1>
     <div>
-      <p>TRAIL is a research lab at the University of Connecticut. We collect publicly reported cases in which an armed group or a violent extremist used AI, whether for attacks or for propaganda, recruitment, fundraising and other non-violent work, code each case using a published codebook, and release the data for anyone to use.</p>
+      <p>TRAIL is a research lab at the University of Connecticut. We collect publicly reported cases in which an armed group or a violent extremist used AI, whether for attacks or for propaganda, recruitment, fundraising, and other non-violent work, code each case using a published codebook, and release the data for anyone to use.</p>
       <p>From 2027, student coders will search for new cases each week, and two coders will check each case before it enters a release.</p>
       <div class="link-row"><a href="#tracker">Explore the data</a><a href="#network">Join the network</a><a href="#students">Become a coder</a></div>
     </div>
@@ -427,7 +427,7 @@ function vOverviewBand(){
     <div>
       <div class="eyebrow">The record so far</div>
       <h2>${words[N] ? words[N] : N} documented cases</h2>
-      <div class="book-subtitle">Publicly reported uses of AI by terrorists, insurgents and violent extremists, ${yr0} to ${yr1}.</div>
+      <div class="book-subtitle">Publicly reported uses of AI by terrorists, insurgents, and violent extremists, ${yr0} to ${yr1}.</div>
       <div class="fig" id="tl" role="img" aria-label="Timeline of documented cases, one dot per case, coloured by sophistication"><svg></svg></div>
       <div class="legend">${TIERS.map(t=>`<span><i style="background:${TIER[t].d}"></i>${TIER[t].l}</span>`).join('')}</div>
     </div>
@@ -436,7 +436,7 @@ function vOverviewBand(){
         <div><b>${N}</b><small>cases since December ${yr0}</small></div>
         <div><b>${countries}</b><small>countries, plus networks that exist only online</small></div>
         <div><b>${recentOps} of ${recent.length}</b><small>cases since 2025 involved more than propaganda</small></div>
-        <div><b>${official}</b><small>cases in which a court, government, police force or AI provider described the AI use</small></div>
+        <div><b>${official}</b><small>cases in which a court, government, police force, or AI provider described the AI use</small></div>
       </div>
       <p class="band-note">Click a dot to open that case in the tracker. Source: TRAIL AI Data, version 1, cases through ${esc(DATA.through)}.</p>
     </div>
@@ -447,16 +447,16 @@ function vOverviewRest(){
   <section class="section">
     <div class="teaser">
       <div><div class="eyebrow">Incident tracker</div><h3>Terrorist and extremist uses of AI</h3>
-      <p>Filter ${N} cases by actor, ideology, region, year, type of use and confidence. Each case has a short summary and links to its sources.</p></div>
+      <p>Filter ${N} cases by actor, ideology, region, year, type of use, and confidence. Each case has a short summary and links to its sources.</p></div>
       <a class="btn" href="#tracker">Open the tracker</a>
     </div>
   </section>
   <section class="section">
     <div class="section-head"><h2>Our approach</h2></div>
     <div class="approach">
-      <div><p>Armed groups have always borrowed commercial technology, from mobile phones to hobbyist drones. AI stands out because it is cheap, general purpose and available almost anywhere. It lowers the costs that once limited innovation to wealthy organizations with territory and time.</p>
+      <div><p>Armed groups have always borrowed commercial technology, from mobile phones to hobbyist drones. AI stands out because it is cheap, general purpose, and available almost anywhere. It lowers the costs that once limited innovation to wealthy organizations with territory and time.</p>
       <p>Earlier work on terrorist technological innovation (Perkoski 2019) separates a group's desire to innovate from its capacity to do so. It also distinguishes minor innovations, which refine existing tactics, from major ones, which create new ways of attacking. TRAIL applies that framework to AI and tests it against the record.</p></div>
-      <div><p>So far the record shows fast diffusion and mostly minor innovation. Propaganda and translation are still the most common uses, while lone actors increasingly use chatbots to research and plan attacks. A small number of groups with safe haven, engineers and weapons programs have started to apply AI to battlefield problems.</p>
+      <div><p>So far the record shows fast diffusion and mostly minor innovation. Propaganda and translation are still the most common uses, while lone actors increasingly use chatbots to research and plan attacks. A small number of groups with safe haven, engineers, and weapons programs have started to apply AI to battlefield problems.</p>
       <p>Two questions guide our work. Which of those groups could turn AI into a new capability? And will the people charged with prevention be able to see it happening?</p>
       <div class="link-row" style="margin-top:8px"><a href="#method">About the data</a></div></div>
     </div>
@@ -464,7 +464,7 @@ function vOverviewRest(){
   <section class="section">
     <div class="teaser">
       <div><div class="eyebrow">Network</div><h3>Get on the TRAIL</h3>
-      <p>Join our research network for scholars, analysts and practitioners who study armed groups and technology. Members share their research and get feedback from others working on the same questions.</p></div>
+      <p>Join our research network for scholars, analysts, and practitioners who study armed groups and technology. Members share their research and get feedback from others working on the same questions.</p></div>
       <a class="btn" href="#network">Learn more</a>
     </div>
   </section>
@@ -472,7 +472,7 @@ function vOverviewRest(){
   <section class="section">
     <div class="teaser">
       <div><div class="eyebrow">For students</div><h3>TRAIL Maintenance</h3>
-      <p>Undergraduate coders learn how conflict datasets are built: how to find cases, code them and check each other's work. Applications open soon.</p></div>
+      <p>Undergraduate coders learn how conflict datasets are built: how to find cases, code them, and check each other's work. Applications open soon.</p></div>
       <a class="btn" href="#students">Find out more</a>
     </div>
   </section>
@@ -488,7 +488,7 @@ function briefRow(b){
 
 function vBriefs(){
   return `<div class="pagehead"><div class="eyebrow">Series</div><h2>TRAIL Insights</h2>
-    <p class="sub">Short, evidence-based research and policy pieces on how terrorist, insurgent and other armed groups are adopting AI.</p></div>
+    <p class="sub">Short, evidence-based research and policy pieces on how terrorist, insurgent, and other armed groups are adopting AI.</p></div>
     <section class="section" style="margin-top:36px"><div class="pending" style="margin-top:0"><b style="font-family:Fraunces,serif;font-weight:400;font-size:22px;color:var(--ink)">The first issues are in preparation.</b><br>TRAIL Insights will appear four times a year. <a href="#subscribe" style="border-bottom:1px solid var(--ink)">Subscribe to Follow the TRAIL</a> to receive them by email.</div></section>`;
 }
 
@@ -511,7 +511,7 @@ function blockHTML(b){
 function vBrief(b){
   const i = B.indexOf(b), prev = B[i-1], next = B[i+1];
   const pub = b.status === 'published';
-  const cite = `Perkoski, Evan. 2026. "${b.title}" ${DATA.series}, No. ${b.no}. Terrorism, Rebellion and AI Lab, University of Connecticut. ${pub ? b.date + '.' : 'Forthcoming.'}`;
+  const cite = `Perkoski, Evan. 2026. "${b.title}" ${DATA.series}, No. ${b.no}. Terrorism, Rebellion, and AI Lab, University of Connecticut. ${pub ? b.date + '.' : 'Forthcoming.'}`;
   const body = pub ? `${b.lede?`<p class="lede">${esc(b.lede)}</p>`:''}${b.blocks.map(blockHTML).join('')}
       ${b.refs && b.refs.length ? `<h2>References</h2><ol class="refs">${b.refs.map(r=>`<li>${linkify(r)}</li>`).join('')}</ol>` : ''}`
     : `<p class="lede">${esc(b.dek)}</p><div class="pending">This piece is in preparation. Planned sections:<ol>${(b.outline||[]).map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>`;
@@ -574,10 +574,10 @@ function vTracker(){
   const indiv = recent.filter(r=>r.actor_type==='lone actor'||r.actor_type==='small cell').length;
   const offInd = I.filter(r=>r.official && (r.actor_type==='lone actor'||r.actor_type==='small cell')).length;
   return `<div class="pagehead"><div class="eyebrow">TRAIL AI Data &middot; version 1</div><h2>Terrorist and extremist uses of AI</h2>
-    <p class="sub">Each case is a publicly reported instance of a terrorist, insurgent or violent extremist actor, or an ideologically motivated individual who intends violence or supports a violent movement, using AI for any purpose. The data record uses of AI, not only attacks, so a case can be as violent as planning a bombing or as ordinary as translating a video. Summaries describe what happened without operational detail.</p></div>
+    <p class="sub">Each case is a publicly reported instance of a terrorist, insurgent, or violent extremist actor, or an ideologically motivated individual who intends violence or supports a violent movement, using AI for any purpose. The data record uses of AI, not only attacks, so a case can be as violent as planning a bombing or as ordinary as translating a video. Summaries describe what happened without operational detail.</p></div>
   ${harmSplit()}
   <div class="howmade" style="margin:28px 0 0;padding:18px 20px;border:1px solid var(--rule);border-left:6px solid #c8471a;max-width:900px"><b style="display:block;font-weight:600;margin-bottom:6px">How these data are made</b><p style="margin:0;font-size:15px;line-height:1.55;color:var(--ink-2)">Cases are found through AI-assisted searches and coded or reviewed by the lab director. Starting in 2027, trained student coders will review every case against its original sources, and the next release will report how often coders agree. <a href="#search-method" data-jump="search-method" style="border-bottom:1px solid currentColor;white-space:nowrap">Read the methodology &darr;</a></p></div>
-  <div class="dl"><div><div class="eyebrow">Download &middot; version 1 &middot; December 2026</div><h3>${N} cases, free to use with citation</h3><p>CSV and JSON files with every case and its sources. A full codebook and an archived release with a DOI will follow.</p><div class="aside-label" style="margin-top:16px">Suggested citation</div><div class="cite">Perkoski, Evan. 2026. TRAIL AI Data, version 1. Terrorism, Rebellion and AI Lab, University of Connecticut. https://trailhq.org. DOI forthcoming.</div><button class="copy" data-copy="Perkoski, Evan. 2026. TRAIL AI Data, version 1. Terrorism, Rebellion and AI Lab, University of Connecticut. https://trailhq.org. DOI forthcoming.">Copy citation</button></div>
+  <div class="dl"><div><div class="eyebrow">Download &middot; version 1 &middot; December 2026</div><h3>${N} cases, free to use with citation</h3><p>CSV and JSON files with every case and its sources. A full codebook and an archived release with a DOI will follow.</p><div class="aside-label" style="margin-top:16px">Suggested citation</div><div class="cite">Perkoski, Evan. 2026. TRAIL AI Data, version 1. Terrorism, Rebellion, and AI Lab, University of Connecticut. https://trailhq.org. DOI forthcoming.</div><button class="copy" data-copy="Perkoski, Evan. 2026. TRAIL AI Data, version 1. Terrorism, Rebellion, and AI Lab, University of Connecticut. https://trailhq.org. DOI forthcoming.">Copy citation</button></div>
   <div class="dlbtns"><a class="btn" href="data/TRAIL_AI_v1.csv" download>CSV</a><a class="btn ghost" href="data/TRAIL_AI_v1.json" download>JSON</a></div></div>
 
   <div class="stats">
@@ -587,7 +587,7 @@ function vTracker(){
     <div><b>${official}</b><small>have an official statement of the AI use</small></div>
   </div>
   <div class="findings">
-    <div class="finding"><strong>From content toward operations.</strong>${preC===pre.length?'Every case':preC+' of '+pre.length+' cases'} before 2024 involved propaganda, imagery or translation. Since 2025, ${recentOps} of ${recent.length} cases have involved attack research, planning, weapons or other operational uses.</div>
+    <div class="finding"><strong>From content toward operations.</strong>${preC===pre.length?'Every case':preC+' of '+pre.length+' cases'} before 2024 involved propaganda, imagery, or translation. Since 2025, ${recentOps} of ${recent.length} cases have involved attack research, planning, weapons, or other operational uses.</div>
     <div class="finding"><strong>More individuals.</strong>Online supporter networks dominate the early record. Since 2025, lone actors and small cells account for ${indiv} of ${recent.length} cases, and many of them are teenagers.</div>
     <div class="finding"><strong>Uneven visibility.</strong>${offInd} of the ${official} officially documented cases involve individuals or small cells, whose chat logs end up in court. Use by organizations comes to light mainly through defectors and AI providers.</div>
   </div>
@@ -621,14 +621,14 @@ function vTracker(){
     <th data-k="date">Date</th><th data-k="actor">Actor</th><th data-k="atype" class="hide-s">Type</th><th data-k="country" class="hide-s">Country</th><th data-k="use">Main use</th><th data-k="conf">Confidence</th>
   </tr></thead><tbody id="tb"></tbody></table></div>
   <p class="csub" style="margin-top:12px">Includes data from the <a href="https://incidentdatabase.ai/" target="_blank" rel="noopener" style="border-bottom:1px solid currentColor">AI Incident Database</a> (CC BY-SA 4.0) for ${DATA.n_aiid} cases. <a href="#method" style="border-bottom:1px solid currentColor">Sources and license</a>.</p>
-  <p class="csub">Confidence: three squares for an official record (court, government, police or AI provider), two for credible research or journalism with direct evidence, and one for a single source or an unverified claim. Dot colour shows the sophistication tier.</p>
+  <p class="csub">Confidence: three squares for an official record (court, government, police, or AI provider), two for credible research or journalism with direct evidence, and one for a single source or an unverified claim. Dot colour shows the sophistication tier.</p>
   ${methodAI()}`;
 }
 
 function harmSplit(){
   const v = I.filter(r=>r.violent_use).length, nv = N - v, pc = Math.round(100*nv/N);
   return `<div class="split" id="split">
-    <button class="half nv ${F.harm==='nonviolent'?'on':''}" data-harm="nonviolent" aria-pressed="${F.harm==='nonviolent'}" style="flex:${nv} 1 0"><b>${nv}</b><span>Non-violent uses</span><small>Propaganda, deepfakes, recruitment, translation, training, fundraising and evading detection.</small></button>
+    <button class="half nv ${F.harm==='nonviolent'?'on':''}" data-harm="nonviolent" aria-pressed="${F.harm==='nonviolent'}" style="flex:${nv} 1 0"><b>${nv}</b><span>Non-violent uses</span><small>Propaganda, deepfakes, recruitment, translation, training, fundraising, and evading detection.</small></button>
     <button class="half vi ${F.harm==='violent'?'on':''}" data-harm="violent" aria-pressed="${F.harm==='violent'}" style="flex:${v} 1 0"><b>${v}</b><span>Violent uses</span><small>Planning an attack, choosing a target, researching weapons, or drones and autonomy.</small></button>
   </div>
   <p class="csub" style="margin-top:8px">${pc} percent of cases involve no use of AI to plan or carry out violence. A case counts as violent if AI was used for any of the violent purposes listed, even when it was also used for propaganda. Propaganda that celebrates violence is a non-violent use. Click either side to filter.</p>`;
@@ -682,20 +682,20 @@ function detail(r){
 function vMethod(){
   const sn = DATA.scope_notes;
   return `<div class="pagehead"><div class="eyebrow">About</div><h2>About TRAIL and the data</h2>
-    <p class="sub" style="margin-bottom:18px">TRAIL, the Terrorism, Rebellion and AI Lab, is based in the Department of Political Science at the University of Connecticut and directed by Evan Perkoski. The lab builds open data on how armed groups adopt AI and trains students in conflict research.</p>
-    <p class="sub">The AI data record cases in which a terrorist, insurgent, violent extremist or other violent nonstate actor, or an ideologically motivated individual who intends violence or supports a violent movement, used AI. Each row is one actor-incident.</p>
-    <p class="sub">The unit is a use of AI, not an attack. A case counts whether the AI was used for violence, such as planning an attack or researching weapons, or for non-violent purposes, such as propaganda, recruitment, translation, fundraising, training or evading detection. Most cases so far are of the second kind.</p></div>
+    <p class="sub" style="margin-bottom:18px">TRAIL, the Terrorism, Rebellion, and AI Lab, is based in the Department of Political Science at the University of Connecticut and directed by Evan Perkoski. The lab builds open data on how armed groups adopt AI and trains students in conflict research.</p>
+    <p class="sub">The AI data record cases in which a terrorist, insurgent, violent extremist, or other violent nonstate actor, or an ideologically motivated individual who intends violence or supports a violent movement, used AI. Each row is one actor-incident.</p>
+    <p class="sub">The unit is a use of AI, not an attack. A case counts whether the AI was used for violence, such as planning an attack or researching weapons, or for non-violent purposes, such as propaganda, recruitment, translation, fundraising, training, or evading detection. Most cases so far are of the second kind.</p></div>
   <div class="two-col" style="margin-top:32px"><div class="prose method">
     <h2>Actor types</h2>
     <dl>${[['organization','A named group with leadership and structure, such as the Islamic State or the Houthis, acting as the group or through its official media outlets.'],['small cell','Two to five people acting together, whether on their own or under the direction of a group.'],['lone actor','One person acting alone, although they may be inspired by a group or in contact with its members.'],['supporter network','A loose community of sympathizers, usually online, that makes or shares content without direction from a group. Anonymous individual posters within such communities are coded here as well.'],['aggregate','A source, usually a company, that reports misuse across many users without identifying any one actor.']].map(([k,d])=>`<dt>${esc(ATYPE[k])}</dt><dd>${d}</dd>`).join('')}</dl>
-    <p>Small cells, lone actors and supporter networks are also marked as <i>organization-linked</i> when sources report that a named group directed them or that they acted on its behalf.</p>
+    <p>Small cells, lone actors, and supporter networks are also marked as <i>organization-linked</i> when sources report that a named group directed them or that they acted on its behalf.</p>
     <h2>Sophistication tiers</h2>
     <p>For analysis, we group the thirteen use codes into three tiers. The grouping follows the distinction between refining existing practices and building new capabilities.</p>
-    <div class="tiers">${[['content','Propaganda, deepfakes, translation, chatbot characters, recruitment and training.'],['operational','Research, target selection, planning, weapons questions or cyber tooling that stand in for expertise.'],['capability','AI applied to a group\'s battlefield or weapons-engineering problems.']].map(([t,d])=>`<div style="border-color:${TIER[t].c}"><b>${TIER[t].l}</b>${d}</div>`).join('')}</div>
+    <div class="tiers">${[['content','Propaganda, deepfakes, translation, chatbot characters, recruitment, and training.'],['operational','Research, target selection, planning, weapons questions, or cyber tooling that stand in for expertise.'],['capability','AI applied to a group\'s battlefield or weapons-engineering problems.']].map(([t,d])=>`<div style="border-color:${TIER[t].c}"><b>${TIER[t].l}</b>${d}</div>`).join('')}</div>
     <h2>Confidence</h2>
-    <dl>${[3,2,1].map(n=>`<dt>${conf(n)} ${esc(CONF[n])}</dt><dd>${esc({3:'A court, government, police or AI-provider record.',2:'Credible research or journalism with direct evidence, such as monitoring by research centres or interviews in the field.',1:'A single secondary source, a contested attribution, or an AI role that is alleged but not verified.'}[n])}</dd>`).join('')}</dl>
+    <dl>${[3,2,1].map(n=>`<dt>${conf(n)} ${esc(CONF[n])}</dt><dd>${esc({3:'A court, government, police, or AI-provider record.',2:'Credible research or journalism with direct evidence, such as monitoring by research centres or interviews in the field.',1:'A single secondary source, a contested attribution, or an AI role that is alleged but not verified.'}[n])}</dd>`).join('')}</dl>
     <h2>Sources and license</h2>
-    <p>Every case is coded from public sources: court and police records, government statements, AI providers' threat reports, research centres and journalism. Case summaries are written by TRAIL, and every case links to its sources.</p>
+    <p>Every case is coded from public sources: court and police records, government statements, AI providers' threat reports, research centres, and journalism. Case summaries are written by TRAIL, and every case links to its sources.</p>
     <p>${DATA.n_aiid} cases also appear in the <a href="https://incidentdatabase.ai/" target="_blank" rel="noopener" style="border-bottom:1px solid var(--ink)">AI Incident Database</a> (AIID), and each links to its AIID entry. AIID incident data are licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener" style="border-bottom:1px solid var(--ink)">CC BY-SA 4.0</a>. The database is described in McGregor, Sean. 2021. "Preventing Repeated Real World AI Failures by Cataloging Incidents: The AI Incident Database." <i>Proceedings of the AAAI Conference on Artificial Intelligence</i> 35(17): 15458&ndash;63. Material from research organizations and news outlets is cited and linked, not reproduced.</p>
     <h2>Inclusion and exclusion</h2>
     <dl>${sn.map(s=>`<dt>${esc(s.item)}</dt><dd>${linkify(s.note)}</dd>`).join('')}</dl>
@@ -703,7 +703,7 @@ function vMethod(){
   <aside>
     <div class="aside-block"><div class="aside-label">Version</div>Version 1, December 2026. Cases through ${esc(DATA.through)}.</div>
     <div class="aside-block"><div class="aside-label">Download</div><div class="link-row" style="margin-top:4px"><a href="data/TRAIL_AI_v1.csv" download>CSV</a><a href="data/TRAIL_AI_v1.json" download>JSON</a></div></div>
-    <div class="aside-block"><div class="aside-label">Cite as</div><div class="cite">Perkoski, Evan. 2026. TRAIL AI Data, version 1. Terrorism, Rebellion and AI Lab, University of Connecticut. https://trailhq.org. DOI forthcoming.</div><button class="copy" data-copy="Perkoski, Evan. 2026. TRAIL AI Data, version 1. Terrorism, Rebellion and AI Lab, University of Connecticut. https://trailhq.org. DOI forthcoming.">Copy citation</button></div>
+    <div class="aside-block"><div class="aside-label">Cite as</div><div class="cite">Perkoski, Evan. 2026. TRAIL AI Data, version 1. Terrorism, Rebellion, and AI Lab, University of Connecticut. https://trailhq.org. DOI forthcoming.</div><button class="copy" data-copy="Perkoski, Evan. 2026. TRAIL AI Data, version 1. Terrorism, Rebellion, and AI Lab, University of Connecticut. https://trailhq.org. DOI forthcoming.">Copy citation</button></div>
     <div class="aside-block"><div class="aside-label">Report a case</div>If you know of a documented case we have missed, or see an error, email evan.perkoski@uconn.edu with a public source. Corrections are listed with the next release.</div>
   </aside></div>`;
 }
@@ -711,20 +711,20 @@ function vMethod(){
 
 function vStudents(){
   return `<div class="pagehead"><div class="eyebrow">Students</div><h2>Student coders</h2>
-    <p class="sub">TRAIL's data are built by trained undergraduate coders. Coders look for new cases in the news, court records and research reports, code each case using the TRAIL codebook, and check one another's work before anything is released.</p></div>
+    <p class="sub">TRAIL's data are built by trained undergraduate coders. Coders look for new cases in the news, court records, and research reports, code each case using the TRAIL codebook, and check one another's work before anything is released.</p></div>
   <section class="section" style="margin-top:40px">
     <div class="teaser">
       <div><div class="eyebrow">TRAIL Maintenance</div><h3>Already a coder? Head to Base Camp</h3>
-      <p>Search instructions, file naming, the search log and uploads for current coders. You will need the coder password from the lab director.</p></div>
+      <p>Search instructions, file naming, the search log, and uploads for current coders. You will need the coder password from the lab director.</p></div>
       <a class="btn" href="/basecamp/">Go to Base Camp</a>
     </div>
   </section>
   <section class="section">
     <div class="section-head"><h2>What coders do</h2></div>
     <div class="approach">
-      <div><p>Each coder is assigned a beat, such as a region, a language or a set of sources, and searches it every week for new reports of armed groups or extremists using AI. When a search turns up a possible case, the coder checks it against the inclusion rules, finds the original source and codes the case.</p>
+      <div><p>Each coder is assigned a beat, such as a region, a language, or a set of sources, and searches it every week for new reports of armed groups or extremists using AI. When a search turns up a possible case, the coder checks it against the inclusion rules, finds the original source, and codes the case.</p>
       <p>Every case is coded twice. Coders second-code cases found by a peer without seeing the first coder's answers, and the lab director settles any disagreements.</p></div>
-      <div><p>The work takes about 4 to 6 hours a week. It suits students who read carefully, like detail and are interested in political violence, security or technology. Reading a language other than English is a real asset, since many cases are first reported in local media.</p>
+      <div><p>The work takes about 4 to 6 hours a week. It suits students who read carefully, like detail, and are interested in political violence, security, or technology. Reading a language other than English is a real asset, since many cases are first reported in local media.</p>
       <p>No prior research experience is needed. Training covers everything coders need to know.</p></div>
     </div>
   </section>
@@ -740,7 +740,7 @@ function vStudents(){
   <section class="section">
     <div class="section-head"><h2>What coders get</h2></div>
     <div class="approach">
-      <div><p>Training in the methods behind major conflict datasets, including sourcing, coding rules, intercoder reliability and versioned data releases.</p><p>Credit by name in every release you contribute to.</p></div>
+      <div><p>Training in the methods behind major conflict datasets, including sourcing, coding rules, intercoder reliability, and versioned data releases.</p><p>Credit by name in every release you contribute to.</p></div>
       <div><p>Research assistant pay or independent study credit, depending on the semester.</p><p>A reference from the lab director that speaks to specific, documented research work.</p></div>
     </div>
   </section>
@@ -800,8 +800,8 @@ function vCyber(){
   const shown = CY.filter(e=>e.evidence_status!=='claimed').length, ng = new Set(CY.map(e=>e.group)).size;
   const y0 = cyYears[0], y1 = cyYears[cyYears.length-1];
   return `<div class="pagehead"><div class="eyebrow">TRAIL Cyber Data &middot; preliminary release</div><h2>Which armed groups carry out cyber operations?</h2>
-    <p class="sub">Each case is a cyber operation that a terrorist, insurgent or other armed group carried out or claimed, either itself or through a unit, affiliate or other group tied to it. Every case records how strong the evidence is and how strong the tie to the armed group is.</p>
-    <div class="howmade" style="margin:28px 0 0;padding:18px 20px;border:1px solid var(--rule);border-left:6px solid #c8471a;max-width:900px"><b style="display:block;font-weight:600;margin-bottom:6px">These data are AI-coded and not yet reviewed</b><p style="margin:0;font-size:15px;line-height:1.55;color:var(--ink-2)">Every case in this release was found, read and coded with an AI-assisted tool. No student coder has checked them yet. Starting in 2027, trained student coders will review every case against its original sources, and some cases will change or be removed. <a href="#search-method" data-jump="search-method" style="border-bottom:1px solid currentColor;white-space:nowrap">Read the methodology &darr;</a></p></div></div>
+    <p class="sub">Each case is a cyber operation that a terrorist, insurgent, or other armed group carried out or claimed, either itself or through a unit, affiliate, or other group tied to it. Every case records how strong the evidence is and how strong the tie to the armed group is.</p>
+    <div class="howmade" style="margin:28px 0 0;padding:18px 20px;border:1px solid var(--rule);border-left:6px solid #c8471a;max-width:900px"><b style="display:block;font-weight:600;margin-bottom:6px">These data are AI-coded and not yet reviewed</b><p style="margin:0;font-size:15px;line-height:1.55;color:var(--ink-2)">Every case in this release was found, read, and coded with an AI-assisted tool. No student coder has checked them yet. Starting in 2027, trained student coders will review every case against its original sources, and some cases will change or be removed. <a href="#search-method" data-jump="search-method" style="border-bottom:1px solid currentColor;white-space:nowrap">Read the methodology &darr;</a></p></div></div>
   <div class="stats">
     <div><b>${CY.length}</b><small>cyber operations, ${y0} to ${y1}</small></div>
     <div><b>${ng}</b><small>armed groups</small></div>
@@ -810,7 +810,7 @@ function vCyber(){
   </div>
   <section style="margin:8px 0 30px"><p class="ctitle">Where the groups are based</p><p class="csub">Each circle is an armed group, sized by its number of cases. A filled circle means at least one operation is confirmed or attributed by others; an open circle means every case rests on the group's own claim. Click a circle to filter.</p>
     ${CYCSS}<div style="margin-top:10px">${cyMap(R)}</div></section>
-  <div class="dl"><div><div class="eyebrow">Download &middot; preliminary &middot; December 2026</div><h3>${CY.length} cases, free to use with citation</h3><p>CSV and JSON files with every case and its sources. This release is AI-coded and has not been reviewed by student coders, so check the sources before relying on a case.</p><div class="aside-label" style="margin-top:14px">Suggested citation</div><p style="font-family:'JetBrains Mono',monospace;font-size:13px;background:color-mix(in srgb,var(--ink) 5%,transparent);padding:10px 14px;margin:6px 0 0">Perkoski, Evan. 2026. TRAIL Cyber Data, preliminary release. Terrorism, Rebellion and AI Lab. https://trailhq.org.</p></div>
+  <div class="dl"><div><div class="eyebrow">Download &middot; preliminary &middot; December 2026</div><h3>${CY.length} cases, free to use with citation</h3><p>CSV and JSON files with every case and its sources. This release is AI-coded and has not been reviewed by student coders, so check the sources before relying on a case.</p><div class="aside-label" style="margin-top:14px">Suggested citation</div><p style="font-family:'JetBrains Mono',monospace;font-size:13px;background:color-mix(in srgb,var(--ink) 5%,transparent);padding:10px 14px;margin:6px 0 0">Perkoski, Evan. 2026. TRAIL Cyber Data, preliminary release. Terrorism, Rebellion, and AI Lab. https://trailhq.org.</p></div>
   <div class="dlbtns"><a class="btn" href="data/TRAIL_Cyber_prelim.csv" download>CSV</a><a class="btn ghost" href="data/TRAIL_Cyber_prelim.json" download>JSON</a></div></div>
   <div class="filters" id="cfilters">
     <div class="frow">
@@ -852,26 +852,26 @@ function vCyber(){
         <dt>State link</dt><dd>${e.state_link==='none'?'None reported':esc(e.state_link_note)}</dd>
         ${e.ai_involved?`<dt>AI use</dt><dd>${esc(e.ai_note)}</dd>`:''}
         <dt>Confidence</dt><dd>${conf(e.confidence)}</dd></dl></div></td></tr>`:''}`).join(''):`<tr><td colspan="6" class="empty">No cases match these filters.</td></tr>`}</tbody></table></div>
-  <p class="csub" style="margin-top:12px">Dot colour shows the evidence label. Confirmed: a source independent of the group confirms the operation took place and who did it. Attributed: a government, security firm or researcher attributes the operation to the group. Claimed only: the operation is known only from the group's own claim, sometimes with an outage that others confirmed but did not attribute.</p>
+  <p class="csub" style="margin-top:12px">Dot colour shows the evidence label. Confirmed: a source independent of the group confirms the operation took place and who did it. Attributed: a government, security firm, or researcher attributes the operation to the group. Claimed only: the operation is known only from the group's own claim, sometimes with an outage that others confirmed but did not attribute.</p>
   ${methodCyber()}`;
 }
 function cyRerender(focusQ){ const y = scrollY; view.innerHTML = vCyber(); window.scrollTo(0,y); if (focusQ){ const q=$('cf-q'); q.focus(); q.setSelectionRange(q.value.length,q.value.length);} }
 function vNetwork(){
   return `<div class="pagehead"><div class="eyebrow">Research network</div><h2>Get on the TRAIL</h2>
-    <p class="sub">Join the TRAIL research network, a community of scholars, analysts and practitioners who study how terrorist, insurgent and other armed groups adopt new technology, from AI to cyber operations.</p></div>
+    <p class="sub">Join the TRAIL research network, a community of scholars, analysts, and practitioners who study how terrorist, insurgent, and other armed groups adopt new technology, from AI to cyber operations.</p></div>
   <section class="section" style="margin-top:40px">
     <div class="section-head"><h2>Why join</h2></div>
     <div class="roles">
-      <div class="role"><b>Share your research</b><p>Members can circulate new papers, reports and data with others working on the same questions.</p></div>
-      <div class="role"><b>Get feedback</b><p>Members can ask the network for comments on drafts, research designs and coding questions before their work goes out.</p></div>
-      <div class="role"><b>Be part of a community</b><p>Research on armed groups and AI is spread across disciplines, governments and industry. The network brings those people into contact with one another.</p></div>
+      <div class="role"><b>Share your research</b><p>Members can circulate new papers, reports, and data with others working on the same questions.</p></div>
+      <div class="role"><b>Get feedback</b><p>Members can ask the network for comments on drafts, research designs, and coding questions before their work goes out.</p></div>
+      <div class="role"><b>Be part of a community</b><p>Research on armed groups and AI is spread across disciplines, governments, and industry. The network brings those people into contact with one another.</p></div>
     </div>
   </section>
   <section class="section">
     <div class="section-head"><h2>Who it is for</h2></div>
     <div class="approach">
-      <div><p>Faculty, postdoctoral researchers and graduate students in political science, security studies, computer science and related fields.</p></div>
-      <div><p>Analysts and practitioners in government, international organizations, research centres, journalism and technology companies who work on terrorism, political violence or the misuse of AI.</p></div>
+      <div><p>Faculty, postdoctoral researchers, and graduate students in political science, security studies, computer science, and related fields.</p></div>
+      <div><p>Analysts and practitioners in government, international organizations, research centres, journalism, and technology companies who work on terrorism, political violence, or the misuse of AI.</p></div>
     </div>
   </section>
   <section class="section" id="join-network">
@@ -895,28 +895,28 @@ function methodAI(){
     <div class="prose" style="max-width:780px">
     <p class="lede">This section describes how cases are found and checked, in enough detail that another researcher can repeat the search.</p>
     <h3>Who finds and codes the cases</h3>
-    <p>TRAIL combines AI-assisted searching with trained student coders. An AI-assisted web search tool runs a fixed list of queries, reads the results and drafts a candidate case with its sources. A candidate is a lead, not a finding. From 2027, a trained student coder will check every candidate against its original sources and the inclusion rules before it enters the data, and a second coder will code it independently.</p>
+    <p>TRAIL combines AI-assisted searching with trained student coders. An AI-assisted web search tool runs a fixed list of queries, reads the results, and drafts a candidate case with its sources. A candidate is a lead, not a finding. From 2027, a trained student coder will check every candidate against its original sources and the inclusion rules before it enters the data, and a second coder will code it independently.</p>
     <p>The ${N} cases in version 1 were found through AI-assisted searching and existing research, and coded or reviewed by the lab director, Evan Perkoski. Trained student coders have not yet checked them. They will recode every version 1 case before the next release, and that release will report how often the two codings agree.</p>
     <h3>What the search looks for</h3>
-    <p>The search looks for public reports that a specific actor used, or tried to use, an AI system: a chatbot, an image, audio or video generator, a translation or transcription model, a coding agent, or an AI-enabled device. It looks for any use, violent or not, so propaganda, recruitment, translation and fundraising count as much as attack planning. The unit is the actor-incident, and a recurring series counts once. The <a href="#method" style="border-bottom:1px solid var(--ink)">About page</a> sets out what is included and excluded.</p>
+    <p>The search looks for public reports that a specific actor used, or tried to use, an AI system: a chatbot, an image, audio, or video generator, a translation or transcription model, a coding agent, or an AI-enabled device. It looks for any use, violent or not, so propaganda, recruitment, translation, and fundraising count as much as attack planning. The unit is the actor-incident, and a recurring series counts once. The <a href="#method" style="border-bottom:1px solid var(--ink)">About page</a> sets out what is included and excluded.</p>
     <h3>How we search</h3>
-    <p>We search in two stages, and we begin without group names. Discovery searches pair AI terms such as "artificial intelligence", "ChatGPT", "chatbot", "deepfake" and "AI-generated" with general terms such as terrorist, extremist, militant, plot, attack, propaganda and recruitment, in sixteen languages: English, French, German, Spanish, Italian, Portuguese, Dutch, Swedish, Russian, Turkish, Indonesian, Arabic, Hebrew, Urdu, Persian and Hindi. They also cover court and prosecutor records, police and interior ministry releases, UN Monitoring Team reports, Europol, and the threat reports of AI companies and online-safety regulators. Research centres and other trackers are searched only as a cross-check: a case found there enters the data only once its original source has been found and read.</p>
+    <p>We search in two stages, and we begin without group names. Discovery searches pair AI terms such as "artificial intelligence", "ChatGPT", "chatbot", "deepfake", and "AI-generated" with general terms such as terrorist, extremist, militant, plot, attack, propaganda, and recruitment, in sixteen languages: English, French, German, Spanish, Italian, Portuguese, Dutch, Swedish, Russian, Turkish, Indonesian, Arabic, Hebrew, Urdu, Persian, and Hindi. They also cover court and prosecutor records, police and interior ministry releases, UN Monitoring Team reports, Europol, and the threat reports of AI companies and online-safety regulators. Research centres and other trackers are searched only as a cross-check: a case found there enters the data only once its original source has been found and read.</p>
     <p>A group is added to our follow-up list only once discovery has documented its use of AI, and from then on we also search for it by name. This keeps our own expectations about which groups use AI from shaping the data. The follow-up list currently holds nine groups.</p>
     <p>The current query set has 77 exact strings, 68 for discovery and 9 for follow-up, and the full list can be downloaded above. Two discovery examples:</p>
     <p>${Q('teenager radicalised chatbot OR "AI chatbot" terror plot arrested')}<br>${Q('yihadista detenido "inteligencia artificial" Policía Nacional OR "Guardia Civil"')}</p>
     <p>Each string is entered exactly as written into a web search engine using its United States index. Searches are run one year at a time, so that busy years do not push quieter years out of view. For each year we read results page by page until two pages in a row turn up nothing new. When a year keeps producing new results, we split it into quarters or months and repeat. We also run each search without a date limit to catch the newest reports. In a test, reading only the first page of results found about one in eight of the events that this approach finds. The cases in the current release were found before this method was adopted, mostly from the first page of results. The coder opens any result that points to a specific actor's use of AI. Query strings contain no years; the date range is set with the engine's date filter instead. The engine does not reliably honour the ${Q('site:')} operator, so research outlets are also covered by reading their publication lists directly.</p>
     <h3>Documents read in full</h3>
-    <p>Some cases appear only deep inside long documents, so every search also reads the following in full: the UN Monitoring Team reports on ISIL, al-Qaida and the Taliban; Europol's annual EU Terrorism Situation and Trend Report; the threat reports of OpenAI, Anthropic, Google, Meta and Microsoft; new press releases from the main prosecutors and security services listed above; and new publications from GNET, ICCT, ISD, CTC Sentinel, Tech Against Terrorism, the Counter Extremism Project, MEMRI, ADL and RSIS.</p>
+    <p>Some cases appear only deep inside long documents, so every search also reads the following in full: the UN Monitoring Team reports on ISIL, al-Qaida, and the Taliban; Europol's annual EU Terrorism Situation and Trend Report; the threat reports of OpenAI, Anthropic, Google, Meta, and Microsoft; new press releases from the main prosecutors and security services listed above; and new publications from GNET, ICCT, ISD, CTC Sentinel, Tech Against Terrorism, the Counter Extremism Project, MEMRI, ADL, and RSIS.</p>
     <h3>Dates and logging</h3>
-    <p>A search covers events from 1 January 2021 to the date of the search. The searches behind this release were run on 9 December 2026. Every query is logged with its date, stream, language, exact string, the number of results returned, the number of relevant hits and the cases it produced. Results for the same string change over time, so the date matters.</p>
+    <p>A search covers events from 1 January 2021 to the date of the search. The searches behind this release were run on 9 December 2026. Every query is logged with its date, stream, language, exact string, the number of results returned, the number of relevant hits, and the cases it produced. Results for the same string change over time, so the date matters.</p>
     <h3>Screening</h3>
     <p>A candidate becomes a case only when a dated source describes a specific actor's own use, or attempted use, of an AI system. It is screened out when the source reports no ideological element, when the actor is a state or works for one, when the claim concerns what an AI system produced rather than an actor's use of it, when the source gives no specific instance, or when it duplicates an existing case. Every exclusion is logged with its reason and source so that another coder can check it.</p>
     <h3>Coding as a snapshot</h3>
-    <p>Each case is coded once, from what was public on its coding date, and is not followed over time. Legal stage, casualties and confidence therefore describe the sources on that date. A later verdict does not change the case, except to correct a coding error.</p>
+    <p>Each case is coded once, from what was public on its coding date, and is not followed over time. Legal stage, casualties, and confidence therefore describe the sources on that date. A later verdict does not change the case, except to correct a coding error.</p>
     <h3>Recall test</h3>
     <p>To check whether the search finds what it should, we treat the cases already coded as a reference set and record which of them each query returns. On 9 December 2026 the discovery stage, which uses no group names, reached 62 of the 85 cases then coded (73 percent). The cases it missed are mostly single-source propaganda items from 2023 and 2024, entries on criminal cartels, and items first reported by research centres. They stay in the data, and each records whether the name-free search reaches it. The test is repeated at each search against every case coded before it.</p>
     <h3>Limitations</h3>
-    <p>Public records capture only the AI use that investigators, companies and researchers choose to disclose. Disclosure has grown quickly since AI companies began reporting threats to police, so apparent trends mix changes in behaviour with changes in detection. Search indexes are not exhaustive, and paywalled and non-English court records are under-covered. Because discovery uses general terms, a group whose AI use is reported only under its own name, often in regional press, may be missed until another of its cases surfaces. Many cases rest on allegations that have not been tested in court.</p>
+    <p>Public records capture only the AI use that investigators, companies, and researchers choose to disclose. Disclosure has grown quickly since AI companies began reporting threats to police, so apparent trends mix changes in behaviour with changes in detection. Search indexes are not exhaustive, and paywalled and non-English court records are under-covered. Because discovery uses general terms, a group whose AI use is reported only under its own name, often in regional press, may be missed until another of its cases surfaces. Many cases rest on allegations that have not been tested in court.</p>
     </div>
   </section>`;
 }
@@ -927,28 +927,28 @@ function methodCyber(){
     <div class="prose" style="max-width:780px">
     <p class="lede">The cyber protocol is still a working draft. This preliminary release was built with it, and it will be finalized before the first reviewed release. It is set out here so that others can see how the data are built.</p>
     <h3>Who finds and codes the events</h3>
-    <p>At present every case in the cyber data is AI-coded. An AI-assisted search tool runs fixed query templates, reads the sources and codes each case against the codebook. No student coder has yet checked any of them.</p>
+    <p>At present every case in the cyber data is AI-coded. An AI-assisted search tool runs fixed query templates, reads the sources, and codes each case against the codebook. No student coder has yet checked any of them.</p>
     <p>Starting in 2027, trained student coders will review every AI-coded case against its original sources and the codebook, and a second coder will code each one independently. Releases will report how often the coders agree with each other and with the AI coding. Until that review is done, treat every case as preliminary and check its sources.</p>
     <h3>What counts as a case</h3>
-    <p>A case is a cyber operation that a terrorist, insurgent or other violent nonstate armed group carried out, claimed or was credibly linked to. That covers unauthorized access to systems, accounts or devices; data theft and leaks; espionage malware; ransomware; wiper and other destructive attacks; attacks on industrial systems; denial of service; defacement; and hijacking of broadcast or satellite signals. Only real actions count. Statements of intent, threats, plans, recruitment appeals and claims of capability are not cases. An operation that was launched but failed or was stopped counts, and is coded as an attempt. Phishing and other social engineering count only when a source documents the break-in that followed, and the case is coded by that break-in. Fraud without a documented break-in, such as card fraud, skimming or business email compromise, does not count. Interception of communications counts only when a source says it was done by hacking. Operations led or carried out by a state, including jointly with an armed group, are excluded, as are groups run by states and de facto state bodies.</p>
+    <p>A case is a cyber operation that a terrorist, insurgent, or other violent nonstate armed group carried out, claimed, or was credibly linked to. That covers unauthorized access to systems, accounts, or devices; data theft and leaks; espionage malware; ransomware; wiper and other destructive attacks; attacks on industrial systems; denial of service; defacement; and hijacking of broadcast or satellite signals. Only real actions count. Statements of intent, threats, plans, recruitment appeals, and claims of capability are not cases. An operation that was launched but failed or was stopped counts, and is coded as an attempt. Phishing and other social engineering count only when a source documents the break-in that followed, and the case is coded by that break-in. Fraud without a documented break-in, such as card fraud, skimming, or business email compromise, does not count. Interception of communications counts only when a source says it was done by hacking. Operations led or carried out by a state, including jointly with an armed group, are excluded, as are groups run by states and de facto state bodies.</p>
     <p>When the same group keeps running the same operation with the same methods, it is one case, even when different security firms reported it years apart. A new case starts only when the operation changes: new methods or tools, or clearly different targets. Some cases are single operations and others are a group's campaign or series of claims, and the data mark which.</p>
     <h3>Who counts</h3>
     <p>The data cover armed groups using cyber means. A case counts when the cyber actor is an armed group, meaning an organization that uses organized violence, or is tied to one in any way the sources report: the group's own unit, an affiliate, or an inferred or declared affiliation. Each case records how strong that tie is. Hacking or cyber collectives with no tie to an armed group are not included, and neither are operations led by states. Groups that a state backs are included, and each case records any state link that sources report.</p>
-    <p>A group counts as an armed group if at least one of four sources lists it: the Uppsala Conflict Data Program, the Global Terrorism Database, ACLED, or Iris Malone's data on armed groups. The test is read broadly, so some criminal organizations, such as cartels and gangs in Mexico, Brazil, Ecuador and Venezuela, qualify.</p>
+    <p>A group counts as an armed group if at least one of four sources lists it: the Uppsala Conflict Data Program, the Global Terrorism Database, ACLED, or Iris Malone's data on armed groups. The test is read broadly, so some criminal organizations, such as cartels and gangs in Mexico, Brazil, Ecuador, and Venezuela, qualify.</p>
     <h3>Which actors are searched</h3>
-    <p>Searches run actor by actor. The list has three parts: groups named in six regional lists (Yemen, Lebanon, Palestinian groups, Iraq and Syria, Islamic State and al-Qaeda affiliates, and other regions); every organized nonstate actor in the Uppsala Conflict Data Program's data active from 2021 to 2025, other than communal identity groups; and armed actors those sources do not list. Each actor is searched under its English name, its own-language name and any hacking group, cyber unit or security-industry name already recorded for it.</p>
+    <p>Searches run actor by actor. The list has three parts: groups named in six regional lists (Yemen, Lebanon, Palestinian groups, Iraq and Syria, Islamic State and al-Qaeda affiliates, and other regions); every organized nonstate actor in the Uppsala Conflict Data Program's data active from 2021 to 2025, other than communal identity groups; and armed actors those sources do not list. Each actor is searched under its English name, its own-language name, and any hacking group, cyber unit, or security-industry name already recorded for it.</p>
     <h3>Query templates and terms</h3>
-    <p>Every query follows one of four templates: an actor or alias crossed with a set of cyber terms and a year; the name of a hacking group or a security-industry label with a year; an actor and cyber term restricted to a research or security publisher; and an agency or court name with an actor and words such as charged, indicted or advisory. Every actor is searched in English and in the main language of the area where it operates, using these term sets:</p>
+    <p>Every query follows one of four templates: an actor or alias crossed with a set of cyber terms and a year; the name of a hacking group or a security-industry label with a year; an actor and cyber term restricted to a research or security publisher; and an agency or court name with an actor and words such as charged, indicted, or advisory. Every actor is searched in English and in the main language of the area where it operates, using these term sets:</p>
     <div class="scroll"><table class="mt"><thead><tr><th>Language</th><th>Cyber terms</th></tr></thead><tbody>${T.map(([l,t])=>`<tr><td>${l}</td><td>${esc(t)}</td></tr>`).join('')}</tbody></table></div>
     <h3>Four search streams</h3>
-    <p>The first stream covers official records from national cyber agencies and CERTs, prosecutors, police, courts and the UN Monitoring Team. The second reads the research indexes of security firms, such as Check Point, Proofpoint, Recorded Future, ESET, Microsoft, Google and Mandiant, Lookout, Cisco Talos and Palo Alto Networks, for the whole search period rather than relying on search results. The third covers specialist and regional news. The fourth covers research centres such as GNET, CTC Sentinel, ICT and ICCT.</p>
+    <p>The first stream covers official records from national cyber agencies and CERTs, prosecutors, police, courts, and the UN Monitoring Team. The second reads the research indexes of security firms, such as Check Point, Proofpoint, Recorded Future, ESET, Microsoft, Google and Mandiant, Lookout, Cisco Talos, and Palo Alto Networks, for the whole search period rather than relying on search results. The third covers specialist and regional news. The fourth covers research centres such as GNET, CTC Sentinel, ICT, and ICCT.</p>
     <h3>How results are read</h3>
     <p>Searches are run one year at a time, so that busy years do not push quieter years out of view. For each year we read results page by page until two pages in a row turn up nothing new. When a year keeps producing new results, we split it into quarters or months and repeat. For 2000 to 2019 we start with five-year periods and split them the same way. We also run each search without a date limit to catch the newest reports. In a test, reading only the first page of results found about one in eight of the events that this approach finds. The cases in the current release were found before this method was adopted.</p>
-    <p>We also read the published report archives of the security research firms that most often document these operations (for example Check Point Research, Kaspersky, Proofpoint, ESET, SentinelLabs and Recorded Future), along with public threat-group indexes such as MITRE ATT&amp;CK.</p>
+    <p>We also read the published report archives of the security research firms that most often document these operations (for example Check Point Research, Kaspersky, Proofpoint, ESET, SentinelLabs, and Recorded Future), along with public threat-group indexes such as MITRE ATT&amp;CK.</p>
     <h3>Dates and logging</h3>
-    <p>Events are dated by when the activity happened, or by the report date when that is all that is known, and the data flag which. The data cover operations from 1 January 2000 to the present. Searching so far covers December 2021 to November 2026, and earlier years will be searched before the first release. Every query is logged with its date, engine, stream, language, template, exact string, results returned and relevant hits, and every page read is logged as well. Searches before 9 December 2026 were logged in narrative form and will be rerun under these templates.</p>
+    <p>Events are dated by when the activity happened, or by the report date when that is all that is known, and the data flag which. The data cover operations from 1 January 2000 to the present. Searching so far covers December 2021 to November 2026, and earlier years will be searched before the first release. Every query is logged with its date, engine, stream, language, template, exact string, results returned, and relevant hits, and every page read is logged as well. Searches before 9 December 2026 were logged in narrative form and will be rerun under these templates.</p>
     <h3>Screening</h3>
-    <p>A group's claim about its own operation can support a label of "claimed", but never confirms itself. Confirmed and attributed cases need a source other than the claimant. Leads are screened out when the activity is not a cyber operation, when there is no operation at all (propaganda, rhetoric, intent or claimed capability), when phishing led to no documented compromise, when a state led the operation, when the actor is out of scope (a state unit, a sympathizer with no tie to an armed group, or a group that was the victim), when the event falls outside the window, when it duplicates an existing event, or when the source cannot be read. Each exclusion is logged with its reason.</p>
+    <p>A group's claim about its own operation can support a label of "claimed", but never confirms itself. Confirmed and attributed cases need a source other than the claimant. Leads are screened out when the activity is not a cyber operation, when there is no operation at all (propaganda, rhetoric, intent, or claimed capability), when phishing led to no documented compromise, when a state led the operation, when the actor is out of scope (a state unit, a sympathizer with no tie to an armed group, or a group that was the victim), when the event falls outside the window, when it duplicates an existing event, or when the source cannot be read. Each exclusion is logged with its reason.</p>
     <h3>Recall test</h3>
     <p>Before each release, a coder who did not build the queries will rerun them for 20 known events held out from the data and record how many appear on the first page of results. Missed events are used to add aliases or terms, and each change is logged.</p>
     </div>
@@ -999,7 +999,7 @@ function vSupport(){
   </section>
   <section class="section">
     <div class="section-head"><h2>Back the TRAIL</h2></div>
-    <p style="font-size:16px;line-height:1.6;color:var(--ink-2);max-width:760px;margin:0">TRAIL is a growing lab. To discuss supporting our data, student coders or research, contact the lab director at <a href="mailto:evan.perkoski@uconn.edu">evan.perkoski@uconn.edu</a>.</p>
+    <p style="font-size:16px;line-height:1.6;color:var(--ink-2);max-width:760px;margin:0">TRAIL is a growing lab. To discuss supporting our data, student coders, or research, contact the lab director at <a href="mailto:evan.perkoski@uconn.edu">evan.perkoski@uconn.edu</a>.</p>
   </section>`;
 }
 
