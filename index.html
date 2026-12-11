@@ -315,6 +315,11 @@ body{background:var(--bg)}
 .signup .btn{background:var(--dark);border-color:var(--dark);color:var(--on-dark)}
 @media (max-width:900px){.home-hero,.signup,.dl{grid-template-columns:1fr;gap:24px}.pillars{grid-template-columns:1fr 1fr}.pillars a:nth-child(2){border-right:0}.pillars a:nth-child(-n+2){border-bottom:1px solid var(--rule-soft)}.roles,.steps{grid-template-columns:1fr 1fr}.dlbtns{justify-content:flex-start}.signup{padding:28px 24px}.sitehead{position:static}}
 @media (max-width:600px){.pillars,.roles,.steps,.jform{grid-template-columns:1fr}.pillars a{border-right:0;border-bottom:1px solid var(--rule-soft)}.mark .brand-word{font-size:26px}.issue{grid-template-columns:1fr;gap:4px}}
+.funder{border:1px solid var(--rule);padding:22px 24px;max-width:760px}
+.funder h3{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:24px;margin:8px 0 10px}
+.funder p{font-size:16px;line-height:1.6;color:var(--ink-2);margin:0}
+.funder-note{font-size:13px;line-height:1.5;color:var(--muted);font-style:italic;max-width:760px;margin:16px 0 0}
+footer.site .funded{flex-basis:100%;order:9}
 </style>
 </head>
 <body>
@@ -332,11 +337,12 @@ body{background:var(--bg)}
     <a href="#network" data-r="network">Network</a>
     <a href="#students" data-r="students">Students</a>
     <a href="#method" data-r="method">About</a>
+    <a href="#support" data-r="support">Support</a>
     <a href="#subscribe" data-r="subscribe" class="cta">Subscribe</a>
   </nav>
 </div></header>
 <main id="view" class="container" aria-live="polite"><p style="padding:60px 0;color:#6b6759">Loading&hellip;</p></main>
-<div class="container"><footer class="site"><span>&copy; 2026 TRAIL &middot; Terrorism, Rebellion and AI Lab &middot; University of Connecticut</span><span>Director: Evan Perkoski &middot; evan.perkoski@uconn.edu</span><span><a href="#network">Join the network</a> &middot; <a href="#subscribe">Subscribe</a></span></footer></div>
+<div class="container"><footer class="site"><span>&copy; 2026 TRAIL &middot; Terrorism, Rebellion and AI Lab &middot; University of Connecticut</span><span>Director: Evan Perkoski &middot; evan.perkoski@uconn.edu</span><span><a href="#network">Join the network</a> &middot; <a href="#subscribe">Subscribe</a></span><span class="funded"><a href="#support">Supported by the Eric and Wendy Schmidt Fund for Strategic Innovation</a></span></footer></div>
 <div class="toast" id="toast" role="status"></div>
 <form name="newsletter" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input type="email" name="email"><input name="role"></form>
 <form name="join" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="bot-field"><input name="name"><input type="email" name="email"><input name="year"><input name="languages"><textarea name="message"></textarea></form>
@@ -982,6 +988,21 @@ function drawTimeline(){
 const tlObs = new ResizeObserver(drawTimeline);
 
 /* ---------- router ---------- */
+function vSupport(){
+  return `<div class="pagehead"><div class="eyebrow">Support</div><h2>Trailblazers</h2>
+    <p class="sub">TRAIL&rsquo;s work depends on the people and institutions who fund it. We are grateful for their support.</p></div>
+  <section class="section" style="margin-top:40px">
+    <div class="section-head"><h2>Our funders</h2></div>
+    <div class="funder"><div class="eyebrow">Current support</div><h3>Eric and Wendy Schmidt Fund for Strategic Innovation</h3>
+      <p>TRAIL&rsquo;s research on how armed groups and extremists use artificial intelligence is supported by a grant from the Eric and Wendy Schmidt Fund for Strategic Innovation.</p></div>
+    <p class="funder-note">The views expressed on this site are those of the authors and do not necessarily reflect the views of our funders.</p>
+  </section>
+  <section class="section">
+    <div class="section-head"><h2>Back the TRAIL</h2></div>
+    <p style="font-size:16px;line-height:1.6;color:var(--ink-2);max-width:760px;margin:0">TRAIL is a growing lab. To discuss supporting our data, student coders or research, contact the lab director at <a href="mailto:evan.perkoski@uconn.edu">evan.perkoski@uconn.edu</a>.</p>
+  </section>`;
+}
+
 function route(){
   const h = location.hash.slice(1) || 'overview';
   let r = h, html;
@@ -997,6 +1018,7 @@ function route(){
   else if (h === 'cyber') html = vCyber();
   else if (h === 'network') html = vNetwork();
   else if (h === 'subscribe') html = vSubscribe();
+  else if (h === 'support') html = vSupport();
   else { r = 'overview'; html = null; }
   document.querySelectorAll('#subnav a').forEach(a => a.classList.toggle('on', a.dataset.r === r));
   tlObs.disconnect();
